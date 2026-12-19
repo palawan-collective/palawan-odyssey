@@ -246,6 +246,20 @@ export const destinationGuides: Record<string, DestinationGuide> = {
           "In the east, Honda Bay offers an entirely different day: small islands, coral gardens and a wide horizon. Inland, the karst around Tagabinet and the Iwahig riverbanks invite a slower look at the city beyond its central streets.",
         ],
       },
+      {
+        title: "A river measured, and a city that manages it",
+        body: [
+          "The City Tourism Office gives the Underground River two numbers that are worth keeping together: 8.2 kilometres of total river length, and a 4.3-kilometre navigable section. The boat ride covers the navigable part of a much longer system. The same source records the 1999 UNESCO heritage designation, the New7Wonders of Nature listing, more than 100 wildlife species and limestone formations over 20 million years old.",
+          "Those figures are a reminder that the headline attraction is a managed ecosystem, not a ride. The city also runs the permits, the boats and the visitor rules around it. Treat the queue and the briefing as part of the site, not an obstacle before it.",
+        ],
+      },
+      {
+        title: "Community tourism you can name",
+        body: [
+          "Beyond the underground river, the city promotes community-based tourism with specific operators. Ugong Rock in Tagabinet combines a karst climb with a zipline back down. On the Iwahig River, the Iwahig Community Ecotourism Association runs firefly watching and holds a PATA Gold Award for ecotourism. The Buenavista Viewdeck looks over Ulugan Bay, a deep channel on the mid-western coast.",
+          "These are the places where the money stays closest to the people doing the work. Choose them deliberately, and ask what the current conditions are before you set out.",
+        ],
+      },
     ],
     communities: [
       {
@@ -353,6 +367,20 @@ export const destinationGuides: Record<string, DestinationGuide> = {
           "The geography changes from barangay to barangay. A day in Poblacion is not the same as a trip into the sound or an island crossing; ask the municipal tourism office which communities and routes are currently welcoming visitors.",
         ],
       },
+      {
+        title: "The first capital",
+        body: [
+          "Taytay was once the first capital of Palawan. That administrative history explains more than a plaque: the old town has government buildings, a parish, a harbour and a fort in a compact waterfront, all shaped by its early role in the province.",
+          "The capital moved on, but Taytay's civic life did not. The municipal government still runs health, social welfare, business permits, treasury and agriculture offices across the town, alongside a municipal information office that answers visitor questions directly. Reading the town as a working capital, not a pass-through, changes what you notice.",
+        ],
+      },
+      {
+        title: "A town that works",
+        body: [
+          "The municipal website lists the services a visitor rarely thinks about: civil registry, the municipal health office, social welfare, business permits through the national eLGU system, property assessment, treasury collection and fisheries programs. These are the structures that hold a coastal municipality together between tourism seasons.",
+          "For a traveller, that translates into small useful habits: go to the municipal hall for authoritative local questions, respect that offices keep weekday hours, and understand that a boatman or barangay guide may also be a fisher, farmer or parent who knows the water better than any brochure.",
+        ],
+      },
     ],
     communities: [
       {
@@ -457,6 +485,13 @@ export const destinationGuides: Record<string, DestinationGuide> = {
         body: [
           "Alimanguan recalls the crab-filled mangroves of its Tagbanua settlers. Binga remembers a shell. Port Barton was once known as Itaytay in a local history account. New Agutaya's name speaks of families who crossed from Agutaya; New Canipo's story begins with Cuyo boat arrivals. These are community memories, not a single official master narrative, and the stories belong first to the people who keep them.",
           "Visitors can walk the Long Beach, but the deeper encounter is a conversation with the coastal villages, a locally guided boat day or a quiet visit to a mangrove and waterfall. Ask before photographing people, homes or cultural activities.",
+        ],
+      },
+      {
+        title: "Getting your bearings: airport, road, beach",
+        body: [
+          "San Vicente is not one arrival point. The municipality is reached by air and by road, and the coast is long enough that where you land changes the trip. Long Beach runs through Poblacion, New Agutaya, San Isidro and Alimanguan; Port Barton is reached separately, by road and then boat.",
+          "Decide which address you are visiting before you book: the town centre for the market and municipal offices, a Long Beach barangay for the shoreline, or Port Barton for the islands. The distances look short on a map and run slower on the ground.",
         ],
       },
     ],
@@ -615,6 +650,13 @@ export const destinationGuides: Record<string, DestinationGuide> = {
           "There are no fixed claims here about price, boat frequency or wildlife. Those details belong to the current local operator and conditions on the day.",
         ],
       },
+      {
+        title: "A barangay, with a municipality behind it",
+        body: [
+          "Port Barton is a barangay of San Vicente, not a standalone municipality. That matters for permits, health services and expectations: the municipal government and its offices are in the town centre, while the boats and guesthouses are on the bay. When someone says Port Barton, ask whether they mean the beach village or the wider barangay.",
+          "The other rule is the sea. Islands, reefs and waterfall trails each depend on weather, tide and a local operator. Leave a day of slack and treat every activity as a possibility, not a guaranteed product.",
+        ],
+      },
     ],
     communities: [
       {
@@ -706,6 +748,20 @@ export const destinationGuides: Record<string, DestinationGuide> = {
         body: [
           "Big Lagoon, Small Lagoon, Hidden Beach, Cadlao and the islands of Bacuit Bay are beautiful because the limestone, reef and water remain connected. The municipality has changed and split tour routes over time to respond to crowding and carrying capacity. Route names, access rules and permitted stops are time-sensitive; verify the current programme locally.",
           "On land, Sibaltan, New Ibajay and Mabini offer a different El Nido: archaeology, mangroves, an old sawmill site and village life. Build time for one of these places and the bay begins to feel like a home, not a backdrop.",
+        ],
+      },
+      {
+        title: "A bay inside a larger protected area",
+        body: [
+          "El Nido is not only the postcard bay. The municipality lies at the northern tip of Palawan, between the South China Sea and the Sulu Sea, about 420 kilometres south-west of Manila. The Municipal Tourism Office places it within the El Nido–Taytay Managed Resource Protected Area, which takes in the 45 islands and islets of the Bacuit Archipelago.",
+          "That framing matters when you read a tour map. The islands are the visible part of a protected landscape that also includes forest, mangroves, reefs and the communities living among them. The bay is not a theme park with a boundary; it is a working protected area with people in it.",
+        ],
+      },
+      {
+        title: "Arriving well: the airport, the van, the accredited operator",
+        body: [
+          "There are two common ways in. Flights from Manila, Cebu or Clark reach Lio Airport (ENI) in about an hour and fifteen minutes. The alternative is Puerto Princesa (PPS), then a van or private car of roughly five to six hours. The Municipal Tourism Office is explicit about the next step: book and transact only with Department of Tourism-accredited accommodation, travel agencies and establishments.",
+          "Accreditation is not a luxury badge. It is how safety, environmental responsibility and business permits are checked. Ask to see it before you hand over a deposit, and treat an operator who cannot show it as a reason to walk away.",
         ],
       },
     ],
@@ -851,6 +907,20 @@ export const destinationGuides: Record<string, DestinationGuide> = {
           "San Miguel and San Nicolas are the main named settlements; smaller island barangays are reached by boat. Plan gently, carry supplies responsibly and follow local advice about where landing is welcome.",
         ],
       },
+      {
+        title: "The municipal hall on San Miguel",
+        body: [
+          "Linapacan's local government sits in Barangay San Miguel, on the main island. The municipal hall houses the Office of the Vice Mayor, the Municipal Council and the Rural Health Unit, while a Tourism Information Center assists visitors and social services are coordinated with the provincial government. Offices generally run weekdays from 8:00 to 17:00.",
+          "That is the practical centre of the archipelago: the place to ask about boats, conditions and which islands are welcoming visitors. Go there before you go to the water.",
+        ],
+      },
+      {
+        title: "Four ways the LGU frames a visit",
+        body: [
+          "The municipal website groups visitor activity into four categories: island-hopping and day tours, multi-day expedition cruises, cultural and community-based activities, and camping and accommodation. The categories are a useful map of what the islands actually offer beyond a beach stop.",
+          "They also imply different levels of commitment. A day tour is one boat and one crew; an expedition cruise is a moving base; community activities depend on hosts; camping needs supplies and permission. Decide which kind of trip you are taking before you arrive, and arrange it with local operators.",
+        ],
+      },
     ],
     communities: [
       {
@@ -948,6 +1018,20 @@ export const destinationGuides: Record<string, DestinationGuide> = {
         body: [
           "UNESCO's Tentative List describes the island's steep limestone, brackish lakes and the Tagbanwa households who live there. Community stewardship is not a decorative addition to the view: it sets the terms of access. Some lakes and areas are closed or sacred; follow the current instructions of Tagbanwa guides and site wardens without exception.",
           "On Busuanga, the town's life continues beyond tourism: schools, port, market, farms and barangays spread across the island. A longer stay lets visitors see both sides of Coron — not only the lagoons, but the communities that connect them.",
+        ],
+      },
+      {
+        title: "Thirty-four places, and the people who look after them",
+        body: [
+          "The municipal tourism office counts 34 natural tourist attractions in Coron. Fifteen of them sit on Coron Island and are managed by the island's Indigenous People, the Tagbanua. The rest are spread across the municipality: 17 beaches, 14 diving and marine spots including reefs and wrecks, Mount Maquinit hot spring in Tagumpay for health and wellness, and leisure stops such as Mount Tapyas, Mount Dalara and De Vega Island.",
+          "The numbers are a useful corrective to the language of hidden paradise. These are recognised, managed sites, many with custodians, fees and rules. The visitor's part is simple: pay where asked, follow the warden, and leave the reef and the sacred places as you found them.",
+        ],
+      },
+      {
+        title: "Kasadyaan: the town's own calendar",
+        body: [
+          "Coron's annual festival, Kasadyaan, honours local culture and the town's patron, Saint Augustine, around his feast day on 28 August. Church activities, processions and masses sit alongside street dancing, parades and music performed by schools, communities and organisations.",
+          "It is a reminder that Coron is a parish town with a long civic life, not only a dive base. If you are there in late August, treat the festival as a community event first: watch from the edge of the procession, ask before photographing, and let residents lead.",
         ],
       },
     ],
@@ -1154,6 +1238,13 @@ export const destinationGuides: Record<string, DestinationGuide> = {
         body: [
           "The Purongitan Festival gathers Cuyonon performance, music and devotion around the feast of San Agustin. Palawan Tourism lists the island's traditions — including Pinundo-pundo, Sayaw, Comedia and Sinulog — alongside the fort, beaches and pilgrimage to Mount Aguado.",
           "The archipelago also holds Pamalican, where Amanpulo sits. That private-island retreat is a separate experience and access is arranged through the resort; it is not a public stop on the Cuyo town walk.",
+        ],
+      },
+      {
+        title: "1680: what the marker actually says",
+        body: [
+          "The NHCP registry records Fort Cuyo as a square stone-and-mortar fortification with four bastions, built around 1680 by the Recollect Augustinians under the Rev. Juan de San Severo. A 1939 Philippines Historical Committee marker gives it Level II historical-marker status.",
+          "Those dates matter because the fort is often described as scenery. It was a defensive and religious structure in a period of maritime raids, and it remains part of parish life. Read the marker, stay in public areas, and treat the church as a working place of worship.",
         ],
       },
     ],

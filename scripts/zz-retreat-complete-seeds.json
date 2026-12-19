@@ -1,0 +1,389 @@
+[
+  {
+    "key": "retreatProfile:two-seasons-coron-island-resort",
+    "profile": {
+      "slug": "two-seasons-coron-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://twoseasonsresorts.com/coron/", "kind": "website", "verified": true },
+        { "label": "Instagram · Two Seasons Philippines", "href": "https://www.instagram.com/twoseasonsphilippines/", "kind": "instagram", "verified": true },
+        { "label": "Facebook · Two Seasons Coron Island", "href": "https://www.facebook.com/twoseasonscoronisland/", "kind": "facebook", "verified": false }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Private island eco-luxury resort", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Scale", "value": "42 bungalows and 4 casitas (46 keys)", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "location", "label": "Address", "value": "Malaroyroy Peninsula, Bulalacao Island, Coron, Palawan", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "location", "label": "Distance from town", "value": "About 22 km south of Coron Town", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "status", "label": "Operating status", "value": "Official website and booking channel active", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Room categories", "value": "Bungalows and casitas with contemporary Filipino tropical design", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Narra Spa, Pawikan Aqua Sports Center, Sulu Restaurant, Bahura Bar, 600 sqm adult and kiddie pool, fitness center, playroom, library, karaoke, conference room, souvenir shop", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "experiences", "label": "Water activities", "value": "Snorkelling, dive courses, transparent kayaks, island tours and watersports", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Self-sufficiency", "value": "No utility power or water; desalination (80 m³/day), sewage treatment with double piping, zero waste discharge and solar water heating", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Wildlife sanctuary", "value": "Turtle and giant clam sanctuary", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Reservations phone", "value": "+63 917 566 5811 · trunk line +63 2 825 171 41", "status": "verified", "source": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Mobile", "value": "+63 917 566 5820", "status": "needs_verification" },
+        { "group": "booking", "label": "Email", "value": "bliss@twoseasonsresorts.com", "status": "needs_verification" },
+        { "group": "location", "label": "Transfer cutoff times", "value": "", "status": "needs_verification" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" },
+        { "group": "media", "label": "Photography rights", "value": "Property photography requires permission from the resort; this site uses labelled destination imagery", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Two Seasons Coron Island Resort", "publisher": "Official property website", "href": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Two Seasons Coron Island Resort & Spa, Palawan",
+        "description": "A private-island eco-luxury resort on the Malaroyroy Peninsula, Coron: 42 bungalows, 4 casitas, house reef, Narra Spa and a self-sustaining island operation."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:lagen-island-resort",
+    "profile": {
+      "slug": "lagen-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://elnidoresorts.com", "kind": "website", "verified": true },
+        { "label": "Facebook · El Nido Resorts", "href": "https://www.facebook.com/elnidoresorts/", "kind": "facebook", "verified": true },
+        { "label": "Instagram · El Nido Resorts", "href": "https://www.instagram.com/elnidoresorts/", "kind": "instagram", "verified": true },
+        { "label": "Instagram · Lagen", "href": "https://www.instagram.com/lagen.elnido/", "kind": "instagram", "verified": false }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Island eco-luxury resort", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Operator / management", "value": "El Nido Resorts, Ayala Land Hospitality", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Scale", "value": "42 rooms (TIEZA listing; confirm final post-renovation inventory)", "status": "third_party" },
+        { "group": "location", "label": "Island", "value": "Lagen Island, Bacuit Bay, El Nido, Palawan", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Room categories", "value": "Water Villa, Forest Suite, Forest Deluxe, Forest Room", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Lagen Spa & Gym, yoga studio, therapeutic pools, private treatment rooms, Lagen Ceremonial Hall, clubhouse, sandbar and Entalula Island wedding venues", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" },
+        { "group": "access", "label": "Getting there", "value": "Commercial flights from Clark, Cebu and Bohol to Lio Airport, El Nido; then a 30-minute boat transfer", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" },
+        { "group": "reputation", "label": "Award", "value": "Two MICHELIN Keys 2026", "status": "verified", "source": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "group": "status", "label": "Operating status", "value": "Official site active; property presented as the reimagined Lagen", "status": "verified", "source": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Phone", "value": "+63 917 584 1576", "status": "needs_verification" },
+        { "group": "booking", "label": "Email", "value": "holiday@elnidoresorts.com", "status": "needs_verification" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" },
+        { "group": "media", "label": "Photography rights", "value": "Property photography requires permission; this site uses labelled destination imagery", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Lagen Island Resort", "publisher": "El Nido Resorts / Ayala Land Hospitality", "href": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "title": "Lagen Island", "publisher": "Ayala Land Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Lagen Island Resort, El Nido, Palawan",
+        "description": "A reimagined island resort in a forested cove of Bacuit Bay: water villas, forest rooms and suites, a new spa and gym, and a 30-minute boat transfer from Lio Airport."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:pangulasian-island-resort",
+    "profile": {
+      "slug": "pangulasian-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://elnidoresorts.com", "kind": "website", "verified": true },
+        { "label": "Facebook · El Nido Resorts", "href": "https://www.facebook.com/elnidoresorts/", "kind": "facebook", "verified": true },
+        { "label": "Instagram · El Nido Resorts", "href": "https://www.instagram.com/elnidoresorts/", "kind": "instagram", "verified": true }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Private island eco-luxury resort", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Operator / management", "value": "El Nido Resorts, Ayala Land Hospitality", "status": "verified", "source": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Scale", "value": "42 villas", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "location", "label": "Island", "value": "Pangulasian Island, Bacuit Bay, El Nido, Palawan", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Villa categories", "value": "Pool Villa, Beach Villa (Ocean View), Kalaw Villa with Private Pool, Canopy Villa (Forest View)", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Spa & Gym with gardens, pools and treatment rooms; diving and dive courses", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Marine setting", "value": "Thriving marine sanctuary surrounding the island", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "access", "label": "Getting there", "value": "Flights from Clark, Cebu or Bohol to Lio Airport; coordinated land and boat transfers included in every stay", "status": "verified", "source": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" },
+        { "group": "reputation", "label": "Awards", "value": "One MICHELIN Key 2026; Condé Nast Traveller UK Triple Crown; Destinasian Readers' Choice 2026", "status": "verified", "source": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "group": "status", "label": "Operating status", "value": "Official website and booking channel active", "status": "verified", "source": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Group phone", "value": "+63 2 902 5934", "status": "needs_verification" },
+        { "group": "booking", "label": "Email", "value": "holiday@elnidoresorts.com", "status": "needs_verification" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Pangulasian Island Resort", "publisher": "El Nido Resorts / Ayala Land Hospitality", "href": "https://elnidoresorts.com", "checked": "2026-12-19" },
+        { "title": "Pangulasian Island", "publisher": "Ayala Land Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Pangulasian Island Resort, El Nido, Palawan",
+        "description": "The Island of the Sun: 42 villas, a 750-metre beach and a marine sanctuary in Bacuit Bay, El Nido, with transfers from Lio Airport included."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:floral-island-resort",
+    "profile": {
+      "slug": "floral-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://floralisland-resort.ph/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/floralislandresort", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/floralislandresort/", "kind": "instagram", "verified": true },
+        { "label": "YouTube", "href": "https://www.youtube.com/@floralislandresort", "kind": "youtube", "verified": true }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Exclusive private-island rental, all-inclusive", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Operator", "value": "Family-owned and family-operated", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "location", "label": "Island", "value": "Talacanen Island, Taytay, Palawan", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Scale", "value": "5 cabanas and 2 large rooms; up to 24 guests", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Room mix", "value": "2 air-conditioned single cabanas, 2 air-conditioned duplex cabanas, 2 air-conditioned king rooms, each with outdoor bathrooms", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Panoramic clubhouse and pool, oceanview cliffside massage deck, secluded beach coves, Stairways to Heaven viewpoint, floating raft, Starlink internet", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "dining", "label": "Dining", "value": "Three daily Filipino meals included; beachfront dinners, garden lunches, group barbecues and starlit feasts", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "access", "label": "Getting there", "value": "Private round-trip boat transfers from Caniqui Wharf, Taytay; the property describes itself as 90 minutes from El Nido", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Contact", "value": "floralisland.resort@gmail.com · mobile/WhatsApp +63 917 314 2560", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Eco activities", "value": "Coral planting and eco-adventures offered to guests", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "status", "label": "Operating status", "value": "Official website and booking engine active", "status": "verified", "source": "https://floralisland-resort.ph/", "checked": "2026-12-19" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Floral Island Resort", "publisher": "Official property website", "href": "https://floralisland-resort.ph/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Floral Island Resort, Taytay, Palawan",
+        "description": "A family-owned private-island buyout in Taytay Bay: five cabanas and two rooms for up to 24 guests, all-inclusive meals, boat transfers from Caniqui Wharf."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:princesa-garden-island-resort",
+    "profile": {
+      "slug": "princesa-garden-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://www.princesagardenisland.com/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/princesagarden", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/princesagarden", "kind": "instagram", "verified": true },
+        { "label": "TikTok", "href": "https://www.tiktok.com/@princesagarden", "kind": "tiktok", "verified": true }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Full-service city-island resort", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "location", "label": "Address", "value": "Caniguiran, Barangay Bancao-Bancao, Puerto Princesa, Palawan 5300", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Room categories", "value": "Pool Access Rooms, themed Family Rooms, Water Villas", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Six dining outlets, expansive pools, mini waterpark, indoor playground, game center, KTV, two-level gym, Hilot Spa, sandbar, chapel and event venues for up to 500 guests", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "dining", "label": "Dining", "value": "Six dining outlets", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "reputation", "label": "Recognition", "value": "Three-time ASEAN MICE Venue Standards awardee; consistent TripAdvisor Travelers' Choice winner (property-stated)", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Reservations phones", "value": "+63 917 873 9574 · +63 918 967 5132", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Events phones", "value": "+63 926 741 4072 · +63 906 587 7300", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Reservations email", "value": "reservation@princesagardenisland.com", "status": "needs_verification" },
+        { "group": "booking", "label": "Sales email", "value": "info@princesagardenisland.com", "status": "needs_verification" },
+        { "group": "access", "label": "Airport transfer", "value": "", "status": "needs_verification" },
+        { "group": "status", "label": "Operating status", "value": "Official website and booking channel active", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Princesa Garden Island Resort & Spa", "publisher": "Official property website", "href": "https://www.princesagardenisland.com/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Princesa Garden Island Resort & Spa, Puerto Princesa",
+        "description": "Water villas, family rooms and pool-access rooms, six dining outlets, a mini waterpark, Hilot Spa and event venues in Puerto Princesa, Palawan."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:amanpulo",
+    "profile": {
+      "slug": "amanpulo",
+      "links": [
+        { "label": "Official website", "href": "https://www.aman.com/resorts/amanpulo", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/amanpuloresort/", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/amanpulo/", "kind": "instagram", "verified": true }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Ultra-luxury private island resort", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Operator", "value": "Aman", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "location", "label": "Island", "value": "Pamalican Island, Cuyo Archipelago, Palawan", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "access", "label": "Getting there", "value": "90-minute flight each way from Clark International Airport on a 12-seat twin-engine turboprop to Amanpulo's private airstrip; complimentary car transfer to the private lounge and hangar", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Accommodation", "value": "Casitas in forest canopy, hillside and beach settings; villas up to four bedrooms with private pool, chef and butler", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Aman Spa, wellness and fitness, Kite & Surf Centre, scuba diving, boat fleet and private airstrip", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "dining", "label": "Dining", "value": "The Lagoon Club, Beach Club, The Picnic Grove, The Clubhouse and destination dining", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Phone", "value": "+63 2 7976 5200", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Reservations", "value": "+63 2 8854 0276 · +63 2 5317 3000 · amanpulores@aman.com", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Marine setting", "value": "White-sand beaches and coral reefs surround the island", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "status", "label": "Operating status", "value": "Official website and booking channel active", "status": "verified", "source": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Scale", "value": "", "status": "not_found" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Amanpulo", "publisher": "Aman", "href": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Amanpulo, Pamalican Island, Palawan",
+        "description": "Aman's private-island resort on Pamalican in the Cuyo Archipelago: casitas and villas, Aman Spa, diving and a 90-minute flight from Clark."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:nativo-d-kubo",
+    "profile": {
+      "slug": "nativo-d-kubo",
+      "links": [
+        { "label": "Instagram · unverified", "href": "https://www.instagram.com/nativo_d_kubo/", "kind": "instagram", "verified": false }
+      ],
+      "accommodation": [
+        "8 rooms reported: Garden Bungalows, Deluxe Bungalows, Family Rooms (third-party listings)",
+        "Air-conditioned rooms with private bathrooms reported",
+        "Breakfast and laundry service reported"
+      ],
+      "facilities": [
+        "Outdoor swimming pool",
+        "Garden lounge",
+        "Upstairs seating area"
+      ],
+      "dining": ["Breakfast reported by third-party listings"],
+      "access": [
+        "Purok Katarungan, Barangay New Agutaya, San Vicente, Palawan (third-party)",
+        "Exact directions and active check-in details unverified"
+      ],
+      "contact": [
+        "nativodk@gmail.com (third-party)",
+        "+63 997 284 4434 (third-party)"
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Boutique nature accommodation", "status": "third_party" },
+        { "group": "identity", "label": "Architecture", "value": "Native bamboo architecture", "status": "third_party" },
+        { "group": "location", "label": "Address", "value": "Purok Katarungan, Barangay New Agutaya, San Vicente, Palawan", "status": "third_party" },
+        { "group": "status", "label": "Operating status", "value": "Conflicting third-party notices: TripAdvisor shows temporarily closed while Trip.com lists it as opened in 2025. Confirm directly with the property before publishing or travelling.", "status": "third_party" },
+        { "group": "identity", "label": "Scale", "value": "8 rooms reported (Garden/Deluxe Bungalows, Family Rooms)", "status": "third_party" },
+        { "group": "facilities", "label": "Facilities", "value": "Outdoor pool, garden lounge, upstairs seating area", "status": "third_party" },
+        { "group": "booking", "label": "Contact", "value": "nativodk@gmail.com · +63 997 284 4434", "status": "third_party" },
+        { "group": "booking", "label": "Official website and social accounts", "value": "", "status": "needs_verification" },
+        { "group": "booking", "label": "Direct booking status", "value": "", "status": "needs_verification" },
+        { "group": "access", "label": "Exact street address and directions", "value": "", "status": "needs_verification" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [],
+      "lastVerified": null,
+      "seo": {
+        "title": "Nativo D' Kubo, San Vicente, Palawan",
+        "description": "Bamboo boutique accommodation in New Agutaya, San Vicente. Operating status is under confirmation; details are held until the property confirms."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:tentstar-eco-resort",
+    "profile": {
+      "slug": "tentstar-eco-resort",
+      "links": [
+        { "label": "Official website", "href": "https://tentstar.org/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/TentstarEcoResort", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/tentstar.eco/", "kind": "instagram", "verified": true }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Eco resort and outdoor nature retreat", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "location", "label": "Address", "value": "Bonefacio Street, Port Barton, San Vicente, Palawan 5309", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Room categories", "value": "Deluxe Family Hut (20 m²), Deluxe Sea View Tent, Deluxe Double Hut", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Natural swimming pool with bio-filters and no chlorine, WiFi, Eco Shop, resto-bar, massage treatments", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "experiences", "label": "Activities", "value": "Archery, karaoke, table tennis, badminton, barbecue, board games, trekking, island hopping, snorkelling, scuba diving, bonfires and eco-projects", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Energy and water", "value": "Solar-powered operation; chlorine-free bio-filtered pool", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Whole-resort capacity", "value": "Up to 22 guests for overnight whole-resort rental", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Contact", "value": "+63 905 449 7943 · booking@tentstar.org", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "access", "label": "Getting there", "value": "Just outside Port Barton; road transfer from Puerto Princesa", "status": "third_party" },
+        { "group": "status", "label": "Operating status", "value": "Official website and booking channel active", "status": "verified", "source": "https://tentstar.org/", "checked": "2026-12-19" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Tentstar Eco Resort", "publisher": "Official property website", "href": "https://tentstar.org/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Tentstar Eco Resort, Port Barton, Palawan",
+        "description": "Solar-powered eco resort outside Port Barton: native huts and sea-view tents, a chlorine-free natural pool, resto-bar and jungle activities."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:patawan-island-resort",
+    "profile": {
+      "slug": "patawan-island-resort",
+      "links": [],
+      "accommodation": [
+        "Glamping tents and huts/cottages (operator details, third-party)"
+      ],
+      "facilities": [
+        "Small restaurant",
+        "Basic island infrastructure with limited electricity and locally sourced water"
+      ],
+      "dining": ["Small restaurant; meals available on request"],
+      "access": [
+        "Overland travel from Puerto Princesa to Buliluyan Port, then boat transfer to Patawan Island",
+        "Weather- and sea-state-dependent; advance planning required"
+      ],
+      "contact": [
+        "patawanislandresort@gmail.com (third-party)",
+        "WhatsApp: +63 928 276 3222 / +63 948 197 6347 (third-party)",
+        "Viber: +63 970 811 1240 (third-party)"
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Remote expedition island resort", "status": "third_party" },
+        { "group": "identity", "label": "Operator", "value": "Balabac Islands Expedition", "status": "third_party" },
+        { "group": "location", "label": "Island", "value": "Patawan Island, Balabac, Palawan", "status": "third_party" },
+        { "group": "accommodation", "label": "Accommodation", "value": "Glamping tents and huts/cottages", "status": "third_party" },
+        { "group": "dining", "label": "Dining", "value": "Small restaurant; meals on request", "status": "third_party" },
+        { "group": "access", "label": "Getting there", "value": "Overland Puerto Princesa to Buliluyan Port, then boat transfer", "status": "third_party" },
+        { "group": "booking", "label": "Contact", "value": "patawanislandresort@gmail.com · WhatsApp +63 928 276 3222 / +63 948 197 6347 · Viber +63 970 811 1240", "status": "third_party" },
+        { "group": "status", "label": "Operating status", "value": "Operating according to operator listings; confirm before booking", "status": "third_party" },
+        { "group": "identity", "label": "Scale", "value": "", "status": "not_found" },
+        { "group": "booking", "label": "Official website", "value": "", "status": "needs_verification" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [],
+      "lastVerified": null,
+      "seo": {
+        "title": "Patawan Island Resort, Balabac, Palawan",
+        "description": "Remote expedition accommodation in the Balabac island group, reached overland to Buliluyan Port and then by boat. Details are operator-reported."
+      }
+    }
+  },
+  {
+    "key": "retreatProfile:ariara-island",
+    "profile": {
+      "slug": "ariara-island",
+      "links": [
+        { "label": "Official website", "href": "https://www.ariaraisland.com/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/ariaraisland/", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/ariaraisland", "kind": "instagram", "verified": true },
+        { "label": "Email", "href": "mailto:bliss@ariaraisland.com", "kind": "email", "verified": true }
+      ],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Exclusive private-island rental", "status": "verified", "source": "https://www.ariaraisland.com/", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Scale", "value": "125 acres; 10 villas and suites", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "location", "label": "Location", "value": "Ariara Island, Linapacan, Calamian Archipelago, between Coron and El Nido, about 200 nautical miles southwest of Manila", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "accommodation", "label": "Accommodation", "value": "Beach cottages, jungle villas, Lodge suite", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "facilities", "label": "Key facilities", "value": "Infinity pool, 140-metre pier with cabana, Lodge dining hall and lounge", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "dining", "label": "Dining", "value": "The Lodge dining hall; private dining on the pier cabana", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "environment", "label": "Wildlife", "value": "Private protected reef; nesting turtles, dugong, monitor lizards, birdlife and orchids", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "access", "label": "Getting there", "value": "Charter amphibious aircraft from Manila Bay, or fly to Busuanga (Coron) or El Nido then helicopter or sea transfer", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Contact", "value": "bliss@ariaraisland.com; telephone appointments arranged by email", "status": "verified", "source": "https://www.ariaraisland.com/island", "checked": "2026-12-19" },
+        { "group": "status", "label": "Operating status", "value": "Official website active", "status": "verified", "source": "https://www.ariaraisland.com/", "checked": "2026-12-19" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" }
+      ],
+      "sources": [
+        { "title": "Ariara Island", "publisher": "Official property website", "href": "https://www.ariaraisland.com/", "checked": "2026-12-19" },
+        { "title": "Ariara Island · The Island", "publisher": "Ariara Island", "href": "https://www.ariaraisland.com/island", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Ariara Island, Linapacan, Palawan",
+        "description": "A 125-acre private island rental between Coron and El Nido: ten villas and suites, an infinity pool, a 140-metre pier and a protected reef."
+      }
+    }
+  }
+]

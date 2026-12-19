@@ -14,7 +14,7 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Puerto Princesa Tourism",
@@ -94,7 +94,7 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Municipality of Taytay",
@@ -150,13 +150,13 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Municipality of San Vicente",
           "href": "https://sanvicentepalawan.gov.ph/",
           "kind": "website",
-          "verified": false
+          "verified": true
         },
         {
           "label": "San Vicente Tourism",
@@ -168,7 +168,7 @@
           "label": "San Vicente Tourism Office · Facebook",
           "href": "https://www.facebook.com/omtsvp/",
           "kind": "facebook",
-          "verified": true
+          "verified": false
         }
       ],
       "gallery": [],
@@ -230,13 +230,13 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Municipality of San Vicente",
           "href": "https://sanvicentepalawan.gov.ph/",
           "kind": "website",
-          "verified": false
+          "verified": true
         },
         {
           "label": "San Vicente Tourism (covers Port Barton)",
@@ -286,13 +286,13 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Municipality of El Nido",
           "href": "https://elnido.gov.ph/",
           "kind": "website",
-          "verified": false
+          "verified": true
         },
         {
           "label": "El Nido Municipal Tourism Office",
@@ -366,13 +366,13 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "LGU Linapacan",
           "href": "https://elgu-linapacan-palawan-news.e.gov.ph/home",
           "kind": "website",
-          "verified": false
+          "verified": true
         },
         {
           "label": "Linapacan Tourism · Facebook",
@@ -422,7 +422,7 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Coron Tourism Office",
@@ -434,7 +434,7 @@
           "label": "LGU Coron Tourism Office · Facebook",
           "href": "https://www.facebook.com/p/LGU-CORON-Tourism-Office-100075763701712/",
           "kind": "facebook",
-          "verified": false
+          "verified": true
         }
       ],
       "gallery": [],
@@ -484,13 +484,13 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Province of Palawan · Balabac",
           "href": "https://palawan.gov.ph/balabac/",
           "kind": "website",
-          "verified": false
+          "verified": true
         },
         {
           "label": "Municipality of Balabac · Facebook",
@@ -546,13 +546,13 @@
           "label": "Palawan Provincial Tourism",
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
-          "verified": true
+          "verified": false
         },
         {
           "label": "Province of Palawan · Cuyo",
           "href": "https://palawan.gov.ph/cuyo/",
           "kind": "website",
-          "verified": false
+          "verified": true
         },
         {
           "label": "Cuyo Turismo · Facebook",

@@ -23,7 +23,18 @@ const entries = readdirSync(here)
 const mergeFields = [
   "links", "sources", "gallery", "accommodation", "facilities", "dining",
   "access", "contact", "sustainability", "transport", "visitorInfo", "businesses",
+  "facts",
 ];
+
+// A fact backed by an official source outranks an unverified duplicate, so a
+// later seed file can add research without erasing what was already verified.
+const factRank = {
+  verified: 4,
+  third_party: 3,
+  needs_verification: 2,
+  not_found: 1,
+  not_applicable: 0,
+};
 const byKey = new Map();
 for (const entry of entries) {
   const current = byKey.get(entry.key);
@@ -44,6 +55,27 @@ for (const entry of entries) {
         links.set(link.href, { ...previous, ...link, verified: Boolean(previous?.verified || link.verified) });
       }
       profile[field] = [...links.values()];
+    } else if (field === "facts") {
+      const facts = new Map();
+      for (const fact of combined) {
+        const key = `${fact.group}::${fact.label}`;
+        const previous = facts.get(key);
+        if (!previous || (factRank[fact.status] ?? 0) > (factRank[previous.status] ?? 0)) {
+          facts.set(key, fact);
+        }
+      }
+      profile[field] = [...facts.values()];
+    } else if (field === "sources") {
+      const sources = new Map();
+      for (const source of combined) {
+        const previous = sources.get(source.href);
+        sources.set(source.href, {
+          ...previous,
+          ...source,
+          checked: source.checked ?? previous?.checked ?? null,
+        });
+      }
+      profile[field] = [...sources.values()];
     } else {
       const unique = new Map(combined.map((item) => [JSON.stringify(item), item]));
       profile[field] = [...unique.values()];

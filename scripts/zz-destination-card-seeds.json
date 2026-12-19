@@ -1,0 +1,263 @@
+[
+  {
+    "key": "destinationProfile:puerto-princesa",
+    "profile": {
+      "slug": "puerto-princesa",
+      "links": [
+        { "label": "Puerto Princesa City Government · Facebook", "href": "https://www.facebook.com/puertoprincesaph", "kind": "facebook", "verified": true }
+      ],
+      "gallery": ["6877689", "6877001", "29000009"],
+      "transport": [
+        "Puerto Princesa International Airport (PPS) is the main air gateway for central Palawan.",
+        "The city is the southern start of the northbound passage; road transfers continue to Taytay, El Nido and San Vicente.",
+        "The Underground River lies at Sabang on the west coast and needs a full-day round trip from the city."
+      ],
+      "visitorInfo": [
+        "Underground River entry is managed and permit-based. Confirm current permits, fees and rules with the City Tourism Office before travelling.",
+        "Plaza Cuartel is a Second World War site with an NHCP historical marker; approach it as a place of remembrance.",
+        "Honda Bay island routes, the Iwahig river and community sites have their own access rules. Check current local guidance."
+      ],
+      "bestSeason": "Dry months are generally December–May; the west coast is wetter June–November. Confirm current conditions and park closures before travel.",
+      "sources": [
+        { "title": "City Tourism of Puerto Princesa", "publisher": "City Tourism Office", "href": "https://citytourism.puertoprincesa.ph/", "checked": "2026-12-19" },
+        { "title": "Tourism", "publisher": "Puerto Princesa City Government", "href": "https://puertoprincesa.ph/tourism/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Puerto Princesa, Palawan · Underground River, Heritage and Island Coast",
+        "description": "Palawan's capital and the southern start of the northbound passage: the Underground River, Plaza Cuartel heritage, Honda Bay and the island coast around it."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:taytay",
+    "profile": {
+      "slug": "taytay",
+      "links": [
+        { "label": "Municipality of Taytay", "href": "https://taytaypalawan.gov.ph/", "kind": "website", "verified": true }
+      ],
+      "gallery": ["40534612", "14013180", "8395910"],
+      "transport": [
+        "Taytay sits on the national highway between Puerto Princesa and El Nido.",
+        "Boat access to the bay, Malampaya Sound and island communities depends on sea state and local arrangements."
+      ],
+      "visitorInfo": [
+        "Fort Santa Isabel is a living heritage site. Check opening and restoration access, and do not climb fragile masonry.",
+        "Malampaya Sound is a protected seascape. Choose a local, low-noise boat operator, and never expect a wildlife sighting.",
+        "Coordinate island and Lake Manguao visits with the municipal tourism office."
+      ],
+      "bestSeason": "Dry months are generally December–May; the east coast is sheltered through much of the wetter season. Confirm conditions locally before boat travel.",
+      "sources": [
+        { "title": "Municipal Government of Taytay", "publisher": "Municipality of Taytay, Palawan", "href": "https://taytaypalawan.gov.ph/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Taytay, Palawan · Fort Santa Isabel, Malampaya Sound and the Island Coast",
+        "description": "A fortified harbour town: the 1667 Fort Santa Isabel, Malampaya Sound, Lake Manguao and the limestone islands of Taytay Bay."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:san-vicente",
+    "profile": {
+      "slug": "san-vicente",
+      "links": [
+        { "label": "Municipality of San Vicente", "href": "https://sanvicentepalawan.gov.ph/", "kind": "website", "verified": true },
+        { "label": "San Vicente Tourism", "href": "https://sanvicentepalawan.gov.ph/tourism/", "kind": "website", "verified": true }
+      ],
+      "gallery": ["36946015", "36945989", "12487047"],
+      "transport": [
+        "San Vicente is served by San Vicente Airport (SWL) and by road from Puerto Princesa and El Nido.",
+        "Long Beach runs through several barangays; Port Barton is reached separately by road and boat."
+      ],
+      "visitorInfo": [
+        "Long Beach crosses four barangays. Read it through the villages that border it and respect private land.",
+        "Marine trips, waterfalls and mangroves are working landscapes. Arrange local guides and check conditions.",
+        "Ask before photographing people, homes or cultural activities."
+      ],
+      "bestSeason": "Dry months are generally December–May; the north-west coast is wetter June–November. Confirm current sea and road conditions before travel.",
+      "sources": [
+        { "title": "Municipality of San Vicente", "publisher": "Municipal Government of San Vicente", "href": "https://sanvicentepalawan.gov.ph/", "checked": "2026-12-19" },
+        { "title": "Tourism", "publisher": "Municipal Government of San Vicente", "href": "https://sanvicentepalawan.gov.ph/tourism/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "San Vicente, Palawan · Long Beach, Port Barton and Ten Barangays",
+        "description": "Fourteen kilometres of Long Beach across four barangays, Port Barton's reefs and islands, mangroves and waterfalls on Palawan's north-west coast."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:port-barton",
+    "profile": {
+      "slug": "port-barton",
+      "links": [
+        { "label": "Municipality of San Vicente", "href": "https://sanvicentepalawan.gov.ph/", "kind": "website", "verified": true },
+        { "label": "San Vicente Tourism · Port Barton", "href": "https://sanvicentepalawan.gov.ph/tourism/", "kind": "website", "verified": true }
+      ],
+      "gallery": ["8692501", "33206597", "8395914"],
+      "transport": [
+        "Port Barton is a barangay of San Vicente, reached by road from the town centre and by boat from its beach.",
+        "Island and reef trips leave from the village waterfront with authorised local boat operators."
+      ],
+      "visitorInfo": [
+        "Boat departures, protected-area rules and access to private islands are set locally and can change with weather.",
+        "Use a licensed boat operator, keep distance from turtles and never stand on coral.",
+        "Arrange waterfall guides locally and check water levels after rain."
+      ],
+      "bestSeason": "Dry months are generally December–May; the west coast is wetter June–November. Confirm sea conditions before boat trips.",
+      "sources": [
+        { "title": "Tourism", "publisher": "Municipal Government of San Vicente", "href": "https://sanvicentepalawan.gov.ph/tourism/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Port Barton, Palawan · Reef Islands, Waterfalls and a Village Bay",
+        "description": "A coastal barangay of San Vicente: a sheltered bay, island and reef trips, mangroves and forest waterfalls, with locally operated boats."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:el-nido",
+    "profile": {
+      "slug": "el-nido",
+      "links": [
+        { "label": "Municipality of El Nido", "href": "https://elnido.gov.ph/", "kind": "website", "verified": true },
+        { "label": "El Nido Municipal Tourism Office", "href": "https://www.elnidoofficial.com/", "kind": "website", "verified": true }
+      ],
+      "gallery": ["31533424", "38280349", "460715"],
+      "transport": [
+        "Fly direct to Lio Airport (ENI) from Manila, Cebu or Clark, or fly to Puerto Princesa (PPS) and take a van or private car (about 5–6 hours).",
+        "Island tours leave from the El Nido town waterfront; transfers to Lagen and Pangulasian are arranged by the resorts."
+      ],
+      "visitorInfo": [
+        "Tour routes, permits and carrying-capacity rules change. Verify the current programme with the Municipal Tourism Office.",
+        "Archaeological and community sites require permission and a local guide.",
+        "Do not touch or remove cultural material, and keep distance from wildlife and coral."
+      ],
+      "bestSeason": "Dry months are generally December–May; the west coast is wetter June–November. Confirm current tour routes and sea conditions locally.",
+      "sources": [
+        { "title": "Municipality of El Nido", "publisher": "Municipal Government of El Nido", "href": "https://elnido.gov.ph/", "checked": "2026-12-19" },
+        { "title": "El Nido Municipal Tourism Office", "publisher": "Municipal Tourism Office of El Nido", "href": "https://www.elnidoofficial.com/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "El Nido, Palawan · Bacuit Bay, Lagoon Routes and Island Resorts",
+        "description": "Limestone islands and lagoons in Bacuit Bay, 18 barangays, archaeological heritage and a managed island-hopping programme."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:linapacan",
+    "profile": {
+      "slug": "linapacan",
+      "links": [
+        { "label": "Local Government of Linapacan", "href": "https://elgu-linapacan-palawan-news.e.gov.ph/home", "kind": "website", "verified": true }
+      ],
+      "gallery": ["11246998", "35269338", "2416888"],
+      "transport": [
+        "Linapacan is a maritime municipality reached by boat from El Nido and Coron; multi-day expeditions pass through the island group.",
+        "Boat connections depend on weather and local operators; arrange landings in advance."
+      ],
+      "visitorInfo": [
+        "Many islands are lived on, privately held or environmentally sensitive. Land only where the local community welcomes it.",
+        "Caseledan Fort is a fragile ruin. Arrange a local guide and never climb or disturb the masonry.",
+        "Carry supplies responsibly and follow local advice about sea conditions."
+      ],
+      "bestSeason": "Dry months are generally December–May. The crossing between El Nido and Coron is weather-dependent; confirm conditions with your boat operator.",
+      "sources": [
+        { "title": "Local Government of Linapacan", "publisher": "Municipality of Linapacan", "href": "https://elgu-linapacan-palawan-news.e.gov.ph/home", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Linapacan, Palawan · Fifty Islands Between El Nido and Coron",
+        "description": "A ten-barangay island municipality in the blue-water passage between El Nido and Coron, with clear reefs, fishing communities and a Spanish-era fort ruin."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:coron",
+    "profile": {
+      "slug": "coron",
+      "links": [
+        { "label": "Coron Tourism Office", "href": "https://coron.gov.ph/coron-tourism/", "kind": "website", "verified": true },
+        { "label": "LGU Coron Tourism Office · Facebook", "href": "https://www.facebook.com/p/LGU-CORON-Tourism-Office-100075763701712/", "kind": "facebook", "verified": true }
+      ],
+      "gallery": ["13769996", "13256504", "2346015"],
+      "transport": [
+        "Fly to Busuanga (USU, Francisco B. Reyes Airport), then transfer by road to Coron Town and by boat to island properties.",
+        "Island tours and dive boats leave from Coron Town; transfers depend on weather and tide."
+      ],
+      "visitorInfo": [
+        "Lakes, wrecks and reefs have separate access rules and fees. Confirm current local guidance.",
+        "Shipwrecks are fragile historical sites. Dive within your training and never remove artefacts.",
+        "Tagbanwa ancestral waters require respect for community rules and protected areas."
+      ],
+      "bestSeason": "Dry months are generally December–May; the north-east is exposed to the wetter season from June–November. Confirm dive and boat conditions locally.",
+      "sources": [
+        { "title": "Coron Tourism", "publisher": "Municipality of Coron", "href": "https://coron.gov.ph/coron-tourism/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Coron, Palawan · Lakes, Wrecks and Tagbanwa Island Heritage",
+        "description": "Kayangan and Barracuda lakes, World War II wrecks, reefs and the ancestral waters of Coron Island, reached via Busuanga."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:balabac",
+    "profile": {
+      "slug": "balabac",
+      "links": [
+        { "label": "Province of Palawan · Balabac", "href": "https://palawan.gov.ph/balabac/", "kind": "website", "verified": true }
+      ],
+      "gallery": ["33549425", "36758179", "8395897"],
+      "transport": [
+        "Balabac is the far south. Travel is overland from Puerto Princesa toward southern ports, then by boat to the islands.",
+        "Sea conditions govern boats; confirm arrangements with a local operator."
+      ],
+      "visitorInfo": [
+        "This is a remote, lightly developed area. Carry supplies, plan for weather and confirm boats before travelling.",
+        "Cape Melville Lighthouse is a protected historic site.",
+        "Molbog communities and their waters should be approached with respect and local permission."
+      ],
+      "bestSeason": "Dry months are generally December–May. Crossing to the southern islands is weather-dependent; confirm sea conditions locally.",
+      "sources": [
+        { "title": "Balabac", "publisher": "Provincial Government of Palawan", "href": "https://palawan.gov.ph/balabac/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Balabac, Palawan · The Far Southern Islands",
+        "description": "Remote islands at Palawan's southern edge: untouched sandbars and reefs, Molbog communities and the historic Cape Melville Lighthouse."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:cuyo-archipelago",
+    "profile": {
+      "slug": "cuyo-archipelago",
+      "links": [
+        { "label": "Province of Palawan · Cuyo", "href": "https://palawan.gov.ph/cuyo/", "kind": "website", "verified": true }
+      ],
+      "gallery": ["12487047", "2416888", "35650901"],
+      "transport": [
+        "Cuyo is served by Cuyo Airport (CYU) and by boat; Amanpulo runs its own private airstrip with flights from Clark.",
+        "Island transfers between Pamalican and Cuyo Town are arranged privately."
+      ],
+      "visitorInfo": [
+        "Amanpulo occupies all of Pamalican Island; access is only through the resort.",
+        "Fort Cuyo and other heritage sites are community places. Ask locally about opening times.",
+        "Private-plane and charter schedules are weather-dependent; confirm with the operator."
+      ],
+      "bestSeason": "Dry months are generally December–May. Air and sea transfers are weather-dependent; confirm with the operator.",
+      "sources": [
+        { "title": "Cuyo", "publisher": "Provincial Government of Palawan", "href": "https://palawan.gov.ph/cuyo/", "checked": "2026-12-19" },
+        { "title": "Amanpulo · getting here", "publisher": "Aman", "href": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Cuyo Archipelago, Palawan · Fort Cuyo and Pamalican Island",
+        "description": "A scattered north-east island chain with the Spanish-era Fort Cuyo, the Purongitan Festival and Amanpulo on Pamalican Island."
+      }
+    }
+  }
+]

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Photo } from "@/components/photo";
 import type { Retreat } from "@/lib/retreats";
+import { retreatTeasers } from "@/lib/retreat-teasers";
 import type { SiteContent } from "@/lib/site-content";
 
 type CollectionConfig = SiteContent["collection"];
@@ -18,6 +19,7 @@ const layouts = [
 ];
 
 function RetreatCard({ retreat, span, ratio }: { retreat: Retreat; span: string; ratio: string }) {
+  const teaser = retreatTeasers[retreat.slug];
   return (
     <article className={`${span} group`}>
       <Link href={`/retreats/${retreat.slug}`} className="img-zoom relative block overflow-hidden rounded-xl bg-sand" aria-label={`Explore ${retreat.name}`}>
@@ -31,8 +33,14 @@ function RetreatCard({ retreat, span, ratio }: { retreat: Retreat; span: string;
         <h3 className="mt-2 font-display text-[1.6rem] font-light leading-[1.12] text-navy">
           <Link href={`/retreats/${retreat.slug}`} className="transition-colors duration-300 hover:text-gold-deep">{retreat.name}</Link>
         </h3>
-        <p className="mt-1 font-display text-[1.05rem] italic leading-snug text-gold-deep">{retreat.positioning}</p>
-        <p className="mt-3 text-[13px] leading-relaxed text-navy/65">{retreat.summary}</p>
+        <p className="mt-1 font-display text-[1.05rem] italic leading-snug text-gold-deep">{teaser?.hook ?? retreat.positioning}</p>
+        <p className="mt-3 text-[13px] leading-relaxed text-navy/65">{teaser?.teaser ?? retreat.summary}</p>
+        {teaser ? (
+          <p className="mt-4 inline-flex items-center gap-2 border border-navy/15 bg-sand/50 px-3 py-1.5 font-label text-[8px] uppercase tracking-[0.16em] text-navy/55">
+            <span className="h-1 w-1 rounded-full bg-gold" aria-hidden />
+            {teaser.transferBadge}
+          </p>
+        ) : null}
         <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
           <Link href={`/retreats/${retreat.slug}`} className="link-gold inline-flex items-center gap-2">Explore Retreat<span aria-hidden>→</span></Link>
           <Link href="/#enquire" className="font-label text-[10px] uppercase tracking-[0.18em] text-navy/40 transition-colors duration-300 hover:text-navy">Enquire</Link>
