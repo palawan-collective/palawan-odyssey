@@ -61,7 +61,7 @@ function LogoSurface({
             <img
               src={value.logoDataUrl}
               alt=""
-              style={{ width: value.headerSize, maxHeight: value.headerSize * 1.2 }}
+              style={{ height: value.headerSize, width: "auto", maxWidth: "100%" }}
               className="block object-contain"
             />
           ) : (
@@ -364,7 +364,7 @@ export function BrandingPanel({ token, saved, onSaved }: BrandingPanelProps) {
                   <img
                     src={draft.logoDataUrl}
                     alt=""
-                    style={{ width: draft.heroSize, maxHeight: draft.heroSize }}
+                    style={{ height: draft.heroSize, width: "auto", maxWidth: "100%" }}
                     className="block object-contain"
                   />
                 ) : (

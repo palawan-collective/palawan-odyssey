@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BrandLogo, Logo } from "@/components/logo";
+import { BrandLogo, BrandLockup } from "@/components/logo";
 import type { BrandingRecord } from "@/lib/branding";
 import type { SiteContent } from "@/lib/site-content";
 
@@ -25,7 +25,7 @@ export function SiteFooter({
                 variant="lockup"
               />
             ) : (
-              <Logo className="w-[168px] sm:w-[188px]" title={config.brand} />
+              <BrandLockup tone="light" className="h-28 w-auto" />
             )}
             <p className="mt-5 max-w-sm font-display text-[1.5rem] font-light leading-[1.12] text-ivory/90 sm:text-[1.9rem]">
               {config.tagline[0]}<br />{config.tagline[1]}

@@ -129,19 +129,33 @@ export async function readLogoFile(file: File): Promise<
     return { ok: false, error: "The file contents do not match its type. Re-export the logo and try again." };
   }
 
-  const dimensions = await readDimensions(file);
-  const canvasReport =
-    file.type === "image/svg+xml" ? null : await detectAlphaByRendering(file);
-  const transparency = canvasReport ?? checkTransparency(file.type, buffer);
+  // Raster logos are normalized on upload: near-white background pixels become
+  // transparent and the empty margins are trimmed, so the mark sits cleanly on
+  // ivory, navy and photography without a visible block behind it.
+  const normalized = isSvg ? null : await normalizeRasterLogo(file);
+  const dimensions = normalized
+    ? { width: normalized.width, height: normalized.height }
+    : await readDimensions(file);
+  const transparency = normalized
+    ? {
+        transparent: normalized.transparent,
+        reason: normalized.transparent
+          ? `${describeMime(normalized.mime)} normalized on upload: ${normalized.removedBackground ? "white background removed" : "background kept"}, margins trimmed. The mark is transparent and consistent at every size.`
+          : `${describeMime(normalized.mime)} checked: the background is opaque and not white, so it could not be removed automatically. Export a transparent PNG for the cleanest result.`,
+      }
+    : file.type === "image/svg+xml"
+      ? null
+      : await detectAlphaByRendering(file);
+  const finalTransparency = transparency ?? checkTransparency(file.type, buffer);
 
   return {
     ok: true,
-    transparency,
+    transparency: finalTransparency,
     branding: {
-      logoDataUrl: await readFileAsDataUrl(file),
+      logoDataUrl: normalized?.dataUrl ?? (await readFileAsDataUrl(file)),
       logoFileName: file.name.slice(0, 120),
-      logoMime: file.type,
-      logoBytes: file.size,
+      logoMime: normalized?.mime ?? file.type,
+      logoBytes: normalized?.bytes ?? file.size,
       logoWidth: dimensions.width,
       logoHeight: dimensions.height,
       showInHero: false,
@@ -150,6 +164,140 @@ export async function readLogoFile(file: File): Promise<
       footerSize: 168,
     },
   };
+}
+
+/**
+ * Removes a near-white background from a raster logo, trims the empty margins
+ * and returns a transparent PNG. Returns null when the canvas is unavailable or
+ * the image is empty, in which case the original file is kept.
+ */
+async function normalizeRasterLogo(file: File): Promise<
+  | {
+      dataUrl: string;
+      width: number;
+      height: number;
+      mime: string;
+      bytes: number;
+      removedBackground: boolean;
+      transparent: boolean;
+    }
+  | null
+> {
+  return new Promise((resolve) => {
+    const url = URL.createObjectURL(file);
+    const image = new Image();
+    image.onload = () => {
+      try {
+        const maxEdge = 1200;
+        const scale = Math.min(
+          1,
+          maxEdge / Math.max(image.naturalWidth, image.naturalHeight),
+        );
+        const width = Math.max(1, Math.round(image.naturalWidth * scale));
+        const height = Math.max(1, Math.round(image.naturalHeight * scale));
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        const context = canvas.getContext("2d", { willReadFrequently: true });
+        if (!context) {
+          URL.revokeObjectURL(url);
+          resolve(null);
+          return;
+        }
+        context.drawImage(image, 0, 0, width, height);
+        const imageData = context.getImageData(0, 0, width, height);
+        const pixels = imageData.data;
+
+        let removedBackground = false;
+        let minX = width;
+        let minY = height;
+        let maxX = -1;
+        let maxY = -1;
+
+        for (let index = 0; index < pixels.length; index += 4) {
+          const red = pixels[index];
+          const green = pixels[index + 1];
+          const blue = pixels[index + 2];
+          const alpha = pixels[index + 3];
+          if (alpha === 0) continue;
+
+          const lowest = Math.min(red, green, blue);
+          const highest = Math.max(red, green, blue);
+          const neutral = highest - lowest < 20;
+          let nextAlpha = alpha;
+          if (neutral && lowest > 235) {
+            nextAlpha = 0;
+            removedBackground = true;
+          } else if (neutral && lowest > 200) {
+            // Soften anti-aliased edges instead of leaving a grey halo.
+            nextAlpha = Math.round((alpha * (255 - lowest)) / 55);
+          }
+          pixels[index + 3] = nextAlpha;
+
+          if (nextAlpha > 8) {
+            const pixel = index / 4;
+            const x = pixel % width;
+            const y = Math.floor(pixel / width);
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+          }
+        }
+
+        if (maxX < minX || maxY < minY) {
+          URL.revokeObjectURL(url);
+          resolve(null);
+          return;
+        }
+
+        const padding = 2;
+        minX = Math.max(0, minX - padding);
+        minY = Math.max(0, minY - padding);
+        maxX = Math.min(width - 1, maxX + padding);
+        maxY = Math.min(height - 1, maxY + padding);
+        const trimmedWidth = maxX - minX + 1;
+        const trimmedHeight = maxY - minY + 1;
+
+        const output = document.createElement("canvas");
+        output.width = trimmedWidth;
+        output.height = trimmedHeight;
+        const outputContext = output.getContext("2d");
+        if (!outputContext) {
+          URL.revokeObjectURL(url);
+          resolve(null);
+          return;
+        }
+        outputContext.putImageData(imageData, -minX, -minY);
+
+        let transparentPixels = 0;
+        const finalPixels = outputContext.getImageData(0, 0, trimmedWidth, trimmedHeight).data;
+        for (let index = 3; index < finalPixels.length; index += 4) {
+          if (finalPixels[index] < 250) transparentPixels += 1;
+        }
+
+        const dataUrl = output.toDataURL("image/png");
+        URL.revokeObjectURL(url);
+        resolve({
+          dataUrl,
+          width: trimmedWidth,
+          height: trimmedHeight,
+          mime: "image/png",
+          bytes: Math.round(((dataUrl.length - "data:image/png;base64,".length) * 3) / 4),
+          removedBackground,
+          transparent: transparentPixels > 0,
+        });
+      } catch {
+        URL.revokeObjectURL(url);
+        resolve(null);
+      }
+    };
+    image.onerror = () => {
+      URL.revokeObjectURL(url);
+      resolve(null);
+    };
+    image.src = url;
+  });
 }
 
 function readFileAsDataUrl(file: File): Promise<string> {

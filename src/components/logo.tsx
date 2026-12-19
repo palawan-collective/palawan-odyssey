@@ -35,8 +35,8 @@ export function BrandLogo({
       <img
         src={src}
         alt={alt}
-        style={{ width: size, maxHeight: size * 1.25 }}
-        className={`block object-contain ${className}`}
+        style={{ height: size, width: "auto", maxWidth: "100%" }}
+        className={`block shrink-0 select-none object-contain ${className}`}
       />
     );
   }
@@ -48,6 +48,73 @@ export function BrandLogo({
 
 const titleMarkup = (title?: string) =>
   title ? <title>{title}</title> : <title>Palawan Collective</title>;
+
+/**
+ * Official brand artwork extracted from the supplied logo files with the
+ * background removed. Each asset keeps its intrinsic proportions; callers set
+ * only a height so the mark looks identical on every device.
+ */
+export const brandAssets = {
+  markDark: "/brand/pc-mark-dark.png",
+  markLight: "/brand/pc-mark-light.png",
+  wordmarkDark: "/brand/pc-wordmark-dark.png",
+  wordmarkLight: "/brand/pc-wordmark-light.png",
+  lockupDark: "/brand/pc-lockup-dark.png",
+  lockupLight: "/brand/pc-lockup-light.png",
+} as const;
+
+export type BrandTone = "dark" | "light";
+
+export function BrandMark({
+  tone = "dark",
+  className = "h-9 w-auto",
+}: {
+  tone?: BrandTone;
+  className?: string;
+}) {
+  return (
+    <img
+      src={tone === "light" ? brandAssets.markLight : brandAssets.markDark}
+      alt=""
+      aria-hidden="true"
+      className={`block w-auto select-none object-contain ${className}`}
+    />
+  );
+}
+
+export function BrandWordmark({
+  tone = "dark",
+  className = "h-3 w-auto",
+}: {
+  tone?: BrandTone;
+  className?: string;
+}) {
+  return (
+    <img
+      src={tone === "light" ? brandAssets.wordmarkLight : brandAssets.wordmarkDark}
+      alt=""
+      aria-hidden="true"
+      className={`block w-auto select-none object-contain ${className}`}
+    />
+  );
+}
+
+export function BrandLockup({
+  tone = "light",
+  className = "h-28 w-auto",
+}: {
+  tone?: BrandTone;
+  className?: string;
+}) {
+  return (
+    <img
+      src={tone === "light" ? brandAssets.lockupLight : brandAssets.lockupDark}
+      alt=""
+      aria-hidden="true"
+      className={`block w-auto select-none object-contain ${className}`}
+    />
+  );
+}
 
 /** Stippled sea turtle with a spiral shell. */
 export function LogoMark({ className = "", title }: LogoProps) {

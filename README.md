@@ -305,6 +305,12 @@ Defined as Tailwind v4 `@theme` tokens in `src/app/globals.css`:
 - Gold `#c8a96a`, Crimson `#8c1c2b`, Lagoon `#2e8b8b`, Forest `#31483c`
 - Cormorant Garamond display, Inter body, Jost labels
 
+Official logo artwork lives in `public/brand/` as transparent PNGs: turtle mark,
+wordmark and full lockup in dark and light tones, each with fixed intrinsic
+proportions so it renders identically on every device. Uploaded logos override
+these defaults and are normalized on upload (white background removed, margins
+trimmed).
+
 ---
 
 ## Integration status

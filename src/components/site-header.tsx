@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BrandLogo, LogoMark, LogoWordmark } from "@/components/logo";
+import { BrandLogo, BrandMark, BrandWordmark } from "@/components/logo";
 import type { BrandingRecord } from "@/lib/branding";
 import type { SiteContent } from "@/lib/site-content";
 
@@ -53,7 +53,7 @@ export function SiteHeader({ config, branding }: { config: HeaderConfig; brandin
         ].join(" ")}
       >
         <div className={["mx-auto flex items-center justify-between gap-6 px-5 transition-all duration-500 sm:px-8 lg:px-12", light ? "h-[76px] lg:h-[92px]" : "h-[64px] lg:h-[74px]"].join(" ")}>
-          <Link href="/" className="group flex shrink-0 items-center gap-2.5" aria-label={`${config.brand} — home`}>
+          <Link href="/" className="group flex min-w-0 shrink-0 items-center gap-2.5" aria-label={`${config.brand} — home`}>
             {branding.logoDataUrl ? (
               <BrandLogo
                 src={branding.logoDataUrl}
@@ -63,8 +63,8 @@ export function SiteHeader({ config, branding }: { config: HeaderConfig; brandin
               />
             ) : (
               <>
-                <LogoMark className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" title="" />
-                <LogoWordmark className="h-[30px] w-auto sm:h-[34px]" title={config.brand} />
+                <BrandMark tone={light ? "light" : "dark"} className="h-9 w-auto shrink-0" />
+                <BrandWordmark tone={light ? "light" : "dark"} className="hidden h-3 w-auto sm:block" />
               </>
             )}
           </Link>
