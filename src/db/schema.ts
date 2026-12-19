@@ -1,4 +1,4 @@
-import { boolean, doublePrecision, index, integer, jsonb, pgTable, serial, text, timestamp, varchar } from "drizzle-orm/pg-core";
+import { boolean, doublePrecision, index, integer, jsonb, pgTable, serial, text, timestamp, uniqueIndex, varchar } from "drizzle-orm/pg-core";
 
 /**
  * Private travel enquiries. Every enquiry submitted through the concierge form
@@ -155,5 +155,30 @@ export const editorialResearch = pgTable(
       table.status,
     ),
     createdAtIdx: index("editorial_research_created_at_idx").on(table.createdAt),
+  }),
+);
+
+/**
+ * Persistent collection-wide research queue. One row per target; the studio
+ * runner claims rows in priority order, so interrupted work resumes where it
+ * stopped and no target is researched twice.
+ */
+export const researchQueue = pgTable(
+  "research_queue",
+  {
+    id: serial("id").primaryKey(),
+    targetKind: varchar("target_kind", { length: 24 }).notNull(),
+    targetSlug: varchar("target_slug", { length: 140 }).notNull(),
+    targetName: varchar("target_name", { length: 180 }).notNull(),
+    priority: integer("priority").notNull().default(2),
+    status: varchar("status", { length: 24 }).notNull().default("queued"),
+    attempts: integer("attempts").notNull().default(0),
+    draftId: integer("draft_id"),
+    lastError: text("last_error"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => ({
+    targetIdx: uniqueIndex("research_queue_target_idx").on(table.targetKind, table.targetSlug),
   }),
 );

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { AgentControls } from "@/components/agent-controls";
 import { BrandingPanel } from "@/components/branding-panel";
+import { CollectionQueue } from "@/components/collection-queue";
 import { ProfileEditor } from "@/components/profile-editor";
 import type { BrandingRecord } from "@/lib/branding";
 import type { SiteContent, SiteContentKey } from "@/lib/site-content";
@@ -420,8 +421,9 @@ export function SiteAdmin({ adminConfigured, initialContent, updated: initialUpd
         </nav>
 
         {tab === "agent" ? (
-          <div className="mt-6">
+          <div className="mt-6 space-y-6">
             <AgentControls token={token} />
+            <CollectionQueue token={token} />
           </div>
         ) : null}
 
