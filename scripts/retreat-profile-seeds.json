@@ -55,6 +55,21 @@
         "WhatsApp: +63 917 873 9574"
       ],
       "sustainability": [],
+      "facts": [
+        { "group": "identity", "label": "Property category", "value": "Full-service city-island resort", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "identity", "label": "Operator / management", "value": "Not published on the official website", "status": "not_found" },
+        { "group": "location", "label": "Coordinates", "value": "9.7316287, 118.7718241", "status": "verified", "source": "https://www.google.com/maps/dir//9.7316287,118.7718241/@9.731629,118.771824,16z", "checked": "2026-12-19" },
+        { "group": "location", "label": "Address", "value": "Caniguiran, Barangay Bancao-Bancao, Puerto Princesa, Palawan 5300", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "location", "label": "Nearest airport", "value": "Puerto Princesa International Airport (PPS)", "status": "needs_verification", "checked": null },
+        { "group": "status", "label": "Operating status", "value": "Operating; official site and booking channel are active", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "booking", "label": "Direct booking", "value": "Official website booking (SwiftBook)", "status": "verified", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" },
+        { "group": "policies", "label": "Check-in / check-out", "value": "", "status": "not_found" },
+        { "group": "policies", "label": "Cancellation and deposit policy", "value": "", "status": "not_found" },
+        { "group": "accessibility", "label": "Wheelchair and mobility access", "value": "", "status": "needs_verification" },
+        { "group": "emergency", "label": "Nearest hospital and evacuation", "value": "", "status": "needs_verification" },
+        { "group": "media", "label": "Photography rights", "value": "Property photography requires permission from the resort; this site uses labelled destination imagery", "status": "needs_verification" },
+        { "group": "reputation", "label": "Guest reputation", "value": "TripAdvisor Travelers' Choice winner (property-stated; exact years not verified)", "status": "needs_verification", "source": "https://www.princesagardenisland.com/", "checked": "2026-12-19" }
+      ],
       "sources": [
         {
           "title": "Princesa Garden Island Resort & Spa",

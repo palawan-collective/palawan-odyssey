@@ -43,6 +43,48 @@ export type ProfileSource = {
   checked?: string | null;
 };
 
+/**
+ * One researched property fact. Every fact carries its own status, source and
+ * verification date so a gap can never be silently filled with a guess.
+ */
+export type FactStatus =
+  | "verified"
+  | "third_party"
+  | "needs_verification"
+  | "not_found"
+  | "not_applicable";
+
+export type FactGroup =
+  | "identity"
+  | "location"
+  | "status"
+  | "history"
+  | "accommodation"
+  | "amenities"
+  | "utilities"
+  | "facilities"
+  | "dining"
+  | "experiences"
+  | "booking"
+  | "rates"
+  | "policies"
+  | "accessibility"
+  | "emergency"
+  | "community"
+  | "environment"
+  | "media"
+  | "reputation";
+
+export type ProfileFact = {
+  group: FactGroup;
+  label: string;
+  value: string;
+  status: FactStatus;
+  source?: string | null;
+  /** ISO date (YYYY-MM-DD) this fact was last checked. */
+  checked?: string | null;
+};
+
 export type DestinationBusiness = {
   name: string;
   kind: string;
@@ -73,6 +115,8 @@ export type RetreatProfile = {
   dining: string[];
   access: string[];
   contact: string[];
+  /** Complete checklist record: identity, location, policies, media, etc. */
+  facts: ProfileFact[];
   sustainability: { claim: string; evidence: "documented" | "unverified" }[];
   sources: ProfileSource[];
   lastVerified: string | null;
@@ -112,6 +156,17 @@ const LINK_KINDS: ProfileLinkKind[] = [
 
 const photoIds = new Set(Object.values(photographs).map((photo) => photo.id));
 
+export const FACT_GROUPS: FactGroup[] = [
+  "identity", "location", "status", "history", "accommodation", "amenities",
+  "utilities", "facilities", "dining", "experiences", "booking", "rates",
+  "policies", "accessibility", "emergency", "community", "environment", "media",
+  "reputation",
+];
+
+export const FACT_STATUSES: FactStatus[] = [
+  "verified", "third_party", "needs_verification", "not_found", "not_applicable",
+];
+
 export function photoExists(id: string): boolean {
   return photoIds.has(id);
 }
@@ -140,6 +195,7 @@ export function emptyRetreatProfile(slug: string): RetreatProfile {
     dining: [],
     access: [],
     contact: [],
+    facts: [],
     sustainability: [],
     sources: [],
     lastVerified: null,
@@ -223,6 +279,34 @@ function normalizeDate(value: unknown): string | null {
   return Number.isNaN(Date.parse(value)) ? null : value;
 }
 
+function normalizeFacts(value: unknown): ProfileFact[] {
+  if (!Array.isArray(value)) return [];
+  return value
+    .flatMap((item) => {
+      if (typeof item !== "object" || item === null) return [];
+      const row = item as Record<string, unknown>;
+      const label = typeof row.label === "string" ? row.label.trim().slice(0, 160) : "";
+      if (!label) return [];
+      const group =
+        typeof row.group === "string" && (FACT_GROUPS as string[]).includes(row.group)
+          ? (row.group as FactGroup)
+          : "identity";
+      const status =
+        typeof row.status === "string" && (FACT_STATUSES as string[]).includes(row.status)
+          ? (row.status as FactStatus)
+          : "needs_verification";
+      return [{
+        group,
+        label,
+        value: typeof row.value === "string" ? row.value.trim().slice(0, 800) : "",
+        status,
+        source: typeof row.source === "string" ? row.source.trim().slice(0, 1000) : null,
+        checked: normalizeDate(row.checked),
+      }];
+    })
+    .slice(0, 120);
+}
+
 export function normalizeDestinationProfile(slug: string, value: unknown): DestinationProfile {
   const base = emptyDestinationProfile(slug);
   if (typeof value !== "object" || value === null) return base;
@@ -262,6 +346,7 @@ export function normalizeRetreatProfile(slug: string, value: unknown): RetreatPr
     dining: stringList(row.dining),
     access: stringList(row.access),
     contact: stringList(row.contact),
+    facts: normalizeFacts(row.facts),
     sustainability,
     sources: normalizeSources(row.sources),
     lastVerified: normalizeDate(row.lastVerified),
@@ -394,6 +479,27 @@ export function validateRetreatProfile(value: unknown): string | null {
     if (typeof row.claim !== "string" || !row.claim.trim()) return "Every sustainability entry needs a claim.";
     if (row.evidence !== "documented" && row.evidence !== "unverified") {
       return "Sustainability evidence must be documented or unverified.";
+    }
+  }
+  if (!Array.isArray(record.facts)) return "Facts must be an array.";
+  for (const item of record.facts) {
+    if (typeof item !== "object" || item === null) return "Each fact must be an object.";
+    const row = item as Record<string, unknown>;
+    if (typeof row.label !== "string" || !row.label.trim()) return "Every fact needs a label.";
+    if (typeof row.status !== "string" || !(FACT_STATUSES as string[]).includes(row.status)) {
+      return `Fact ${String(row.label)} has an unknown status.`;
+    }
+    if (typeof row.group !== "string" || !(FACT_GROUPS as string[]).includes(row.group)) {
+      return `Fact ${String(row.label)} has an unknown group.`;
+    }
+    if (row.status !== "not_found" && row.status !== "not_applicable" && (typeof row.value !== "string" || !row.value.trim())) {
+      return `Fact ${String(row.label)} needs a value unless it is marked not_found or not_applicable.`;
+    }
+    if (row.source != null && (typeof row.source !== "string" || !validUrl(row.source))) {
+      return `Fact ${String(row.label)} has an invalid source URL.`;
+    }
+    if (row.checked != null && normalizeDate(row.checked) === null) {
+      return `Fact ${String(row.label)} has an invalid checked date.`;
     }
   }
   return null;

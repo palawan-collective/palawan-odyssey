@@ -43,6 +43,10 @@ export function RetreatProfilePanel({
   const verified = profile.links.filter((link) => link.verified);
   const pending = profile.links.length - verified.length;
   const hasDetails = rows.some((row) => profile[row.key].length > 0);
+  const publicFacts = profile.facts.filter(
+    (fact) => fact.status === "verified" || fact.status === "third_party",
+  );
+  const factGroups = [...new Set(publicFacts.map((fact) => fact.group))];
 
   return (
     <section id="property-profile" className="scroll-mt-20 border-t border-navy/10 bg-[#f1ece2] py-16 lg:py-20">
@@ -108,6 +112,51 @@ export function RetreatProfilePanel({
                 </p>
               </div>
             )}
+
+            {publicFacts.length > 0 ? (
+              <div className="mt-8">
+                <p className="eyebrow text-[8px] text-navy/45">Property record</p>
+                <div className="mt-3 grid gap-x-8 gap-y-6 sm:grid-cols-2">
+                  {factGroups.map((group) => (
+                    <div key={group}>
+                      <p className="font-label text-[8px] uppercase tracking-[0.16em] text-gold-deep">{group}</p>
+                      <dl className="mt-2">
+                        {publicFacts
+                          .filter((fact) => fact.group === group)
+                          .map((fact) => (
+                            <div key={`${group}-${fact.label}`} className="border-t border-navy/10 py-2">
+                              <dt className="flex items-center justify-between gap-3">
+                                <span className="font-label text-[8.5px] uppercase tracking-[0.1em] text-navy/45">{fact.label}</span>
+                                <span
+                                  className={[
+                                    "shrink-0 font-label text-[7px] uppercase tracking-[0.12em]",
+                                    fact.status === "verified" ? "text-forest" : "text-gold-deep",
+                                  ].join(" ")}
+                                >
+                                  {fact.status === "verified" ? "Verified" : "Third party"}
+                                </span>
+                              </dt>
+                              <dd className="mt-1 text-[12px] leading-relaxed text-navy/70">{fact.value}</dd>
+                              {fact.source || fact.checked ? (
+                                <dd className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                                  {fact.source ? (
+                                    <a href={fact.source} target="_blank" rel="noreferrer" className="font-label text-[7px] uppercase tracking-[0.12em] text-navy/40 hover:text-gold-deep">
+                                      Source ↗
+                                    </a>
+                                  ) : null}
+                                  {fact.checked ? (
+                                    <span className="font-label text-[7px] uppercase tracking-[0.12em] text-navy/30">Checked {fact.checked}</span>
+                                  ) : null}
+                                </dd>
+                              ) : null}
+                            </div>
+                          ))}
+                      </dl>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ) : null}
 
             {profile.sustainability.length > 0 ? (
               <div className="mt-8">
