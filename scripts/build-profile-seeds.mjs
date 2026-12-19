@@ -46,6 +46,65 @@ const MUNICIPAL = {
  */
 const knownReachable = new Set(["https://turismo.palawan.gov.ph/"]);
 
+/**
+ * Officially sourced links from the December 2026 web research. `verified`
+ * means the URL responded in a script check or was confirmed in the real
+ * browser; everything else is kept for editorial review but hidden publicly.
+ */
+const RESEARCHED = {
+  "puerto-princesa": [
+    { label: "Puerto Princesa Tourism", href: "https://puertoprincesa.ph/tourism/", kind: "website", verified: true },
+    { label: "Puerto Princesa Tourism · Facebook", href: "https://www.facebook.com/ppctourism/", kind: "facebook", verified: true },
+  ],
+  taytay: [
+    { label: "Municipality of Taytay", href: "https://taytaypalawan.gov.ph/", kind: "website", verified: true },
+    { label: "Visit Taytay Palawan Tourism · Facebook", href: "https://www.facebook.com/VisitTaytayPalawanTourism/", kind: "facebook", verified: false },
+  ],
+  "san-vicente": [
+    { label: "San Vicente Tourism", href: "https://sanvicentepalawan.gov.ph/tourism/", kind: "website", verified: true },
+    { label: "San Vicente Tourism Office · Facebook", href: "https://www.facebook.com/omtsvp/", kind: "facebook", verified: true },
+  ],
+  "port-barton": [
+    { label: "San Vicente Tourism (covers Port Barton)", href: "https://sanvicentepalawan.gov.ph/tourism/", kind: "website", verified: true },
+  ],
+  "el-nido": [
+    { label: "El Nido Municipal Tourism Office", href: "https://www.elnidoofficial.com/", kind: "website", verified: true },
+    { label: "LGU El Nido · Facebook", href: "https://www.facebook.com/LGU.ElNido/", kind: "facebook", verified: false },
+  ],
+  linapacan: [
+    { label: "LGU Linapacan", href: "https://elgu-linapacan-palawan-news.e.gov.ph/home", kind: "website", verified: false },
+    { label: "Linapacan Tourism · Facebook", href: "https://www.facebook.com/LinapacanTourismOfficialPage/", kind: "facebook", verified: false },
+  ],
+  coron: [
+    { label: "Coron Tourism Office", href: "https://coron.gov.ph/coron-tourism/", kind: "website", verified: true },
+    { label: "LGU Coron Tourism Office · Facebook", href: "https://www.facebook.com/p/LGU-CORON-Tourism-Office-100075763701712/", kind: "facebook", verified: false },
+  ],
+  balabac: [
+    { label: "Province of Palawan · Balabac", href: "https://palawan.gov.ph/balabac/", kind: "website", verified: false },
+    { label: "Municipality of Balabac · Facebook", href: "https://www.facebook.com/100069342364046/", kind: "facebook", verified: false },
+  ],
+  "cuyo-archipelago": [
+    { label: "Province of Palawan · Cuyo", href: "https://palawan.gov.ph/cuyo/", kind: "website", verified: false },
+    { label: "Cuyo Turismo · Facebook", href: "https://www.facebook.com/CuyoTurismo/", kind: "facebook", verified: false },
+  ],
+};
+
+function withResearched(entry) {
+  const extra = RESEARCHED[entry.profile.slug] ?? [];
+  const links = [...entry.profile.links];
+  for (const link of extra) {
+    if (!links.some((existing) => existing.href === link.href)) links.push(link);
+  }
+  return {
+    ...entry,
+    profile: {
+      ...entry.profile,
+      links,
+      lastVerified: links.some((link) => link.verified) ? today : entry.profile.lastVerified,
+    },
+  };
+}
+
 async function check(url) {
   if (knownReachable.has(url)) return true;
   try {
@@ -100,7 +159,7 @@ for (const [slug, guide] of Object.entries(destinationGuides)) {
   report.push(`${slug}: ${links.filter((link) => link.verified).length}/${links.length} official links verified`);
 }
 
-const merged = [...curated, ...records.filter((record) => !curatedKeys.has(record.key))];
+const merged = [...curated, ...records.filter((record) => !curatedKeys.has(record.key))].map(withResearched);
 writeFileSync(seedsPath, JSON.stringify(merged, null, 2) + "\n");
 console.log(report.join("\n"));
 console.log(`\n${merged.length} destination records written (${curated.length} curated preserved).`);

@@ -1,0 +1,151 @@
+[
+  {
+    "key": "retreatProfile:two-seasons-coron-island-resort",
+    "profile": {
+      "slug": "two-seasons-coron-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://twoseasonsresorts.com/coron/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/twoseasonscoronisland/", "kind": "facebook", "verified": true },
+        { "label": "Two Seasons Philippines · Instagram (group)", "href": "https://www.instagram.com/twoseasonsphilippines/", "kind": "instagram", "verified": true }
+      ],
+      "sources": [
+        { "title": "Two Seasons Coron Island Resort & Spa", "publisher": "Official property website", "href": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Two Seasons Coron Island Resort & Spa, Coron", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:lagen-island-resort",
+    "profile": {
+      "slug": "lagen-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/lagen.elnido/", "kind": "facebook", "verified": true },
+        { "label": "El Nido Resorts · Instagram (group)", "href": "https://www.instagram.com/elnidoresorts/", "kind": "instagram", "verified": true }
+      ],
+      "sources": [
+        { "title": "Lagen Island Resort", "publisher": "Ayalaland Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Lagen Island Resort, El Nido", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:pangulasian-island-resort",
+    "profile": {
+      "slug": "pangulasian-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/pangulasian.elnido/", "kind": "facebook", "verified": true },
+        { "label": "El Nido Resorts · Instagram (group)", "href": "https://www.instagram.com/elnidoresorts/", "kind": "instagram", "verified": true }
+      ],
+      "sources": [
+        { "title": "Pangulasian Island Resort", "publisher": "Ayalaland Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Pangulasian Island Resort, El Nido", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:floral-island-resort",
+    "profile": {
+      "slug": "floral-island-resort",
+      "links": [
+        { "label": "Official website", "href": "https://floralisland-resort.ph/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/floralislandresort", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/floralislandresort/", "kind": "instagram", "verified": true },
+        { "label": "YouTube", "href": "https://www.youtube.com/@floralislandresort", "kind": "youtube", "verified": true }
+      ],
+      "sources": [
+        { "title": "Floral Island Resort", "publisher": "Official property website", "href": "https://floralisland-resort.ph/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Floral Island Resort (Flower Island), Taytay", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:amanpulo",
+    "profile": {
+      "slug": "amanpulo",
+      "links": [
+        { "label": "Official website", "href": "https://www.aman.com/resorts/amanpulo", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/amanpuloresort/", "kind": "facebook", "verified": true },
+        { "label": "Aman · Instagram (group)", "href": "https://www.instagram.com/aman/", "kind": "instagram", "verified": true }
+      ],
+      "sources": [
+        { "title": "Amanpulo", "publisher": "Aman", "href": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Amanpulo, Pamalican Island", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:nativo-d-kubo",
+    "profile": {
+      "slug": "nativo-d-kubo",
+      "links": [
+        { "label": "Instagram (unconfirmed)", "href": "https://www.instagram.com/nativo_d_kubo/", "kind": "instagram", "verified": false }
+      ],
+      "access": [
+        "Third-party listings conflict on operating status; confirm directly with the property before planning a stay."
+      ],
+      "sources": [],
+      "lastVerified": null,
+      "seo": { "title": "Nativo D' Kubo, San Vicente", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:patawan-island-resort",
+    "profile": {
+      "slug": "patawan-island-resort",
+      "links": [],
+      "access": [
+        "Patawan Island, Balabac, Palawan",
+        "Operator-described route: Puerto Princesa to Buliluyan Port, then boat to the island",
+        "Remote island logistics: boat arrangements, weather and supplies need advance planning"
+      ],
+      "contact": [
+        "Operator: Balabac Islands Expedition",
+        "Operator-listed: patawanislandresort@gmail.com",
+        "Operator-listed WhatsApp: +63 928 276 3222 / +63 948 197 6347",
+        "Operator-listed Viber: +63 970 811 1240"
+      ],
+      "sources": [],
+      "lastVerified": null,
+      "seo": { "title": "Patawan Island Resort, Balabac", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:tentstar-eco-resort",
+    "profile": {
+      "slug": "tentstar-eco-resort",
+      "links": [
+        { "label": "Official website", "href": "https://tentstar.org/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/TentstarEcoResort", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/tentstar.eco/", "kind": "instagram", "verified": true }
+      ],
+      "sources": [
+        { "title": "Tentstar Eco Resort", "publisher": "Official property website", "href": "https://tentstar.org/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Tentstar Eco Resort, Port Barton", "description": "" }
+    }
+  },
+  {
+    "key": "retreatProfile:ariara-island",
+    "profile": {
+      "slug": "ariara-island",
+      "links": [
+        { "label": "Official website", "href": "https://www.ariaraisland.com/", "kind": "website", "verified": true },
+        { "label": "Facebook", "href": "https://www.facebook.com/ariaraisland/", "kind": "facebook", "verified": true },
+        { "label": "Instagram", "href": "https://www.instagram.com/ariaraisland", "kind": "instagram", "verified": true }
+      ],
+      "sources": [
+        { "title": "Ariara Island", "publisher": "Official property website", "href": "https://www.ariaraisland.com/", "checked": "2026-12-19" }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": { "title": "Ariara Island, Linapacan", "description": "" }
+    }
+  }
+]

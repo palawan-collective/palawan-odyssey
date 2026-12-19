@@ -1,0 +1,207 @@
+[
+  {
+    "key": "retreatProfile:two-seasons-coron-island-resort",
+    "profile": {
+      "slug": "two-seasons-coron-island-resort",
+      "accommodation": ["Bungalows (42)", "Casitas (4)"],
+      "facilities": [
+        "Two beaches: sunrise and sunset",
+        "600 sqm adult and kiddie pool",
+        "Narra Spa",
+        "Pawikan Aqua Sports Center",
+        "Fitness center and children's playroom",
+        "Conference room, library and karaoke room",
+        "Sandbar connecting to an islet",
+        "House reef with a 200 m west-side beach and a 200 m east-side mangrove beach"
+      ],
+      "dining": ["Sulu Restaurant", "Bahura Bar", "Beach dinner"],
+      "access": [
+        "Malaroyroy Peninsula, Bulalacao Island, Coron, Palawan",
+        "Scenic boat ride from Coron Town, about 22 km south"
+      ],
+      "contact": ["(+63) 2 825 171 41", "(+63) 917 566 5811"],
+      "sustainability": [
+        { "claim": "Self-sustaining island operation with no utility power or water", "evidence": "documented" },
+        { "claim": "Desalination plant producing 80 cubic metres of fresh water per day", "evidence": "documented" },
+        { "claim": "Sewage treatment with double piping and zero waste discharge", "evidence": "documented" },
+        { "claim": "Solar-powered water heaters, one per two bungalows", "evidence": "documented" },
+        { "claim": "Turtle and giant clam sanctuary", "evidence": "unverified" }
+      ],
+      "sources": [
+        { "title": "Two Seasons Coron Island Resort", "publisher": "Official property website", "href": "https://twoseasonsresorts.com/coron/", "checked": "2026-12-19" }
+      ]
+    }
+  },
+  {
+    "key": "retreatProfile:lagen-island-resort",
+    "profile": {
+      "slug": "lagen-island-resort",
+      "accommodation": ["Forest Deluxe", "Forest Room", "Forest Suite", "Water Villa"],
+      "facilities": [
+        "Lagen Spa & Gym",
+        "Yoga studio and therapeutic pools",
+        "Private treatment rooms",
+        "Lagen Ceremonial Hall",
+        "Lagen Clubhouse",
+        "Sandbar wedding venue",
+        "Entalula Island private shores"
+      ],
+      "access": [
+        "Commercial flights from Clark, Cebu and Bohol; charters available",
+        "Arrive at Lio Airport (El Nido), then a 30-minute boat transfer"
+      ],
+      "contact": ["+63 917 584 1576 / +63 917 553 8004", "holiday@ayalalandhospitality.com"],
+      "sustainability": [
+        { "claim": "Eco-sanctuary focused on conservation and care", "evidence": "unverified" }
+      ],
+      "sources": [
+        { "title": "Lagen Island Resort", "publisher": "Ayalaland Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen/", "checked": "2026-12-19" },
+        { "title": "Contact Us", "publisher": "Ayalaland Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/contact-us", "checked": "2026-12-19" }
+      ]
+    }
+  },
+  {
+    "key": "retreatProfile:pangulasian-island-resort",
+    "profile": {
+      "slug": "pangulasian-island-resort",
+      "accommodation": ["Villas (42)", "Signature Villas"],
+      "facilities": [
+        "Spa & Gym with spa gardens and pools",
+        "750-metre white sand beach",
+        "Marine sanctuary",
+        "Diving and dive courses"
+      ],
+      "dining": ["Tuka Bar"],
+      "access": [
+        "Commercial flights from Clark, Cebu and Bohol; charters available",
+        "Lio Airport: coordinated land and boat transfers included in every stay",
+        "Located in Bacuit Bay, El Nido"
+      ],
+      "contact": ["+63 917 584 1576 / +63 917 553 8004", "holiday@ayalalandhospitality.com"],
+      "sustainability": [
+        { "claim": "Thriving marine sanctuary", "evidence": "unverified" }
+      ],
+      "sources": [
+        { "title": "Pangulasian Island Resort", "publisher": "Ayalaland Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido/", "checked": "2026-12-19" },
+        { "title": "Contact Us", "publisher": "Ayalaland Hospitality", "href": "https://ayalalandhospitality.com/en/el-nido/contact-us", "checked": "2026-12-19" }
+      ]
+    }
+  },
+  {
+    "key": "retreatProfile:floral-island-resort",
+    "profile": {
+      "slug": "floral-island-resort",
+      "accommodation": [
+        "Five island-inspired cabanas and two large rooms",
+        "Air-conditioned single cabanas, duplex cabanas and king rooms with outdoor bathrooms",
+        "Groups of up to 24 guests"
+      ],
+      "facilities": [
+        "Panoramic clubhouse and swimming pool",
+        "Oceanview cliffside massage deck",
+        "Secluded beach coves and the Stairways to Heaven viewpoint",
+        "Floating raft",
+        "Starlink internet"
+      ],
+      "dining": [
+        "All-inclusive breakfast, lunch and dinner",
+        "Beachfront dinners, garden lunches, group barbecues and starlit feasts"
+      ],
+      "access": [
+        "Talacanen Island, Taytay, Palawan",
+        "Private round-trip boat transfer from Caniqui Wharf, Taytay",
+        "The property describes itself as about 90 minutes from El Nido"
+      ],
+      "contact": ["floralisland.resort@gmail.com", "Mobile / WhatsApp: +63 917 314 2560"],
+      "sustainability": [
+        { "claim": "Coral planting and eco-activities offered to guests", "evidence": "unverified" }
+      ],
+      "sources": [
+        { "title": "Floral Island Resort", "publisher": "Official property website", "href": "https://floralisland-resort.ph/", "checked": "2026-12-19" }
+      ]
+    }
+  },
+  {
+    "key": "retreatProfile:amanpulo",
+    "profile": {
+      "slug": "amanpulo",
+      "accommodation": ["Casitas", "Villas up to four bedrooms with private pool"],
+      "facilities": [
+        "Aman Spa",
+        "Wellness and fitness facilities",
+        "Kite & Surf Centre",
+        "Scuba diving",
+        "Cruises and private charters",
+        "Private airstrip and boat fleet"
+      ],
+      "dining": ["The Lagoon Club", "Beach Club", "The Picnic Grove", "The Clubhouse", "Destination dining"],
+      "access": [
+        "Pamalican Island, Cuyo, Palawan",
+        "From Clark International Airport (CRK): 90-minute flight each way",
+        "12-seat twin-engine turboprop to Amanpulo's private airstrip",
+        "Complimentary car transfer to Amanpulo's private lounge and hangar"
+      ],
+      "contact": ["+63 2 7976 5200", "Reservations: +63 2 8854 0276 / +63 2 5317 3000", "amanpulores@aman.com"],
+      "sustainability": [],
+      "sources": [
+        { "title": "Amanpulo", "publisher": "Aman", "href": "https://www.aman.com/resorts/amanpulo", "checked": "2026-12-19" }
+      ]
+    }
+  },
+  {
+    "key": "retreatProfile:tentstar-eco-resort",
+    "profile": {
+      "slug": "tentstar-eco-resort",
+      "accommodation": ["Deluxe Family Hut (20 m²)", "Deluxe Sea View Tent", "Deluxe Double Hut"],
+      "facilities": [
+        "Natural swimming pool with bio-filters, no chlorine",
+        "WiFi and Eco Shop",
+        "Archery, karaoke, table tennis, badminton, BBQ and board games",
+        "Trekking",
+        "Massage and beauty treatments",
+        "Solar power"
+      ],
+      "dining": ["Resto-Bar serving Filipino and classic dishes"],
+      "access": [
+        "Bonefacio Street, Port Barton, 5309 Palawan",
+        "Just outside Port Barton, San Vicente"
+      ],
+      "contact": ["+63 905 449 7943", "booking@tentstar.org"],
+      "sustainability": [
+        { "claim": "Solar panels power the resort", "evidence": "documented" },
+        { "claim": "Chlorine-free natural pool with bio-filters and water pumps", "evidence": "documented" },
+        { "claim": "Waste reduction initiatives", "evidence": "unverified" }
+      ],
+      "sources": [
+        { "title": "Tentstar Eco Resort", "publisher": "Official property website", "href": "https://tentstar.org/", "checked": "2026-12-19" }
+      ]
+    }
+  },
+  {
+    "key": "retreatProfile:ariara-island",
+    "profile": {
+      "slug": "ariara-island",
+      "accommodation": ["Beach Cottages", "Jungle Villas", "The Lodge suite", "Ten villas and suites"],
+      "facilities": [
+        "The Lodge dining hall and lounge",
+        "Infinity pool",
+        "140-metre pier with cabana",
+        "Private protected reef"
+      ],
+      "dining": ["The Lodge dining hall"],
+      "access": [
+        "Calamian Archipelago, Linapacan, halfway between Coron and El Nido",
+        "About 200 nautical miles southwest of Manila",
+        "Charter amphibious aircraft from Manila Bay, or fly to Busuanga (Coron) or El Nido and continue by helicopter or sea"
+      ],
+      "contact": ["bliss@ariaraisland.com"],
+      "sustainability": [
+        { "claim": "Private protected reef and wildlife sanctuary with conservation efforts", "evidence": "unverified" }
+      ],
+      "sources": [
+        { "title": "Ariara Island", "publisher": "Official property website", "href": "https://www.ariaraisland.com/", "checked": "2026-12-19" },
+        { "title": "Ariara Island · The Island", "publisher": "Ariara Island", "href": "https://www.ariaraisland.com/island", "checked": "2026-12-19" }
+      ]
+    }
+  }
+]

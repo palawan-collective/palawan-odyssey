@@ -15,6 +15,18 @@
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
           "verified": true
+        },
+        {
+          "label": "Puerto Princesa Tourism",
+          "href": "https://puertoprincesa.ph/tourism/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Puerto Princesa Tourism · Facebook",
+          "href": "https://www.facebook.com/ppctourism/",
+          "kind": "facebook",
+          "verified": true
         }
       ],
       "gallery": [
@@ -83,6 +95,18 @@
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
           "verified": true
+        },
+        {
+          "label": "Municipality of Taytay",
+          "href": "https://taytaypalawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Visit Taytay Palawan Tourism · Facebook",
+          "href": "https://www.facebook.com/VisitTaytayPalawanTourism/",
+          "kind": "facebook",
+          "verified": false
         }
       ],
       "gallery": [],
@@ -133,6 +157,18 @@
           "href": "https://sanvicentepalawan.gov.ph/",
           "kind": "website",
           "verified": false
+        },
+        {
+          "label": "San Vicente Tourism",
+          "href": "https://sanvicentepalawan.gov.ph/tourism/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "San Vicente Tourism Office · Facebook",
+          "href": "https://www.facebook.com/omtsvp/",
+          "kind": "facebook",
+          "verified": true
         }
       ],
       "gallery": [],
@@ -201,6 +237,12 @@
           "href": "https://sanvicentepalawan.gov.ph/",
           "kind": "website",
           "verified": false
+        },
+        {
+          "label": "San Vicente Tourism (covers Port Barton)",
+          "href": "https://sanvicentepalawan.gov.ph/tourism/",
+          "kind": "website",
+          "verified": true
         }
       ],
       "gallery": [],
@@ -250,6 +292,18 @@
           "label": "Municipality of El Nido",
           "href": "https://elnido.gov.ph/",
           "kind": "website",
+          "verified": false
+        },
+        {
+          "label": "El Nido Municipal Tourism Office",
+          "href": "https://www.elnidoofficial.com/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "LGU El Nido · Facebook",
+          "href": "https://www.facebook.com/LGU.ElNido/",
+          "kind": "facebook",
           "verified": false
         }
       ],
@@ -313,6 +367,18 @@
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
           "verified": true
+        },
+        {
+          "label": "LGU Linapacan",
+          "href": "https://elgu-linapacan-palawan-news.e.gov.ph/home",
+          "kind": "website",
+          "verified": false
+        },
+        {
+          "label": "Linapacan Tourism · Facebook",
+          "href": "https://www.facebook.com/LinapacanTourismOfficialPage/",
+          "kind": "facebook",
+          "verified": false
         }
       ],
       "gallery": [],
@@ -357,6 +423,18 @@
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
           "verified": true
+        },
+        {
+          "label": "Coron Tourism Office",
+          "href": "https://coron.gov.ph/coron-tourism/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "LGU Coron Tourism Office · Facebook",
+          "href": "https://www.facebook.com/p/LGU-CORON-Tourism-Office-100075763701712/",
+          "kind": "facebook",
+          "verified": false
         }
       ],
       "gallery": [],
@@ -407,6 +485,18 @@
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
           "verified": true
+        },
+        {
+          "label": "Province of Palawan · Balabac",
+          "href": "https://palawan.gov.ph/balabac/",
+          "kind": "website",
+          "verified": false
+        },
+        {
+          "label": "Municipality of Balabac · Facebook",
+          "href": "https://www.facebook.com/100069342364046/",
+          "kind": "facebook",
+          "verified": false
         }
       ],
       "gallery": [],
@@ -457,6 +547,18 @@
           "href": "https://turismo.palawan.gov.ph/",
           "kind": "website",
           "verified": true
+        },
+        {
+          "label": "Province of Palawan · Cuyo",
+          "href": "https://palawan.gov.ph/cuyo/",
+          "kind": "website",
+          "verified": false
+        },
+        {
+          "label": "Cuyo Turismo · Facebook",
+          "href": "https://www.facebook.com/CuyoTurismo/",
+          "kind": "facebook",
+          "verified": false
         }
       ],
       "gallery": [],
