@@ -1,30 +1,17 @@
-import { timingSafeEqual } from "node:crypto";
 import { eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/db";
+import { adminTokenConfigured, hasAccessIdentity, isAdminRequest } from "@/lib/admin-auth";
 import { editorialResearch } from "@/db/schema";
 
 type Props = { params: Promise<{ id: string }> };
 type ReviewBody = { status?: unknown; reviewerNote?: unknown };
 
-function isAuthorized(request: Request): boolean {
-  const expected = process.env.EDITORIAL_ADMIN_TOKEN;
-  if (!expected || expected.length < 24) return false;
-  const header = request.headers.get("authorization") ?? "";
-  const candidate = header.startsWith("Bearer ") ? header.slice(7) : "";
-  const actual = Buffer.from(candidate);
-  const secret = Buffer.from(expected);
-  return actual.length === secret.length && timingSafeEqual(actual, secret);
-}
-
 export async function PATCH(request: Request, { params }: Props) {
-  if (!process.env.EDITORIAL_ADMIN_TOKEN || process.env.EDITORIAL_ADMIN_TOKEN.length < 24) {
-    return NextResponse.json(
-      { ok: false, error: "The editorial workspace is not enabled." },
-      { status: 503 },
-    );
-  }
-  if (!isAuthorized(request)) {
+  if (!isAdminRequest(request)) {
+    if (!adminTokenConfigured() && !hasAccessIdentity(request)) {
+      return NextResponse.json({ ok: false, error: "The editorial workspace is not enabled." }, { status: 503 });
+    }
     return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
   }
 

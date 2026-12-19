@@ -229,31 +229,29 @@ export function SiteAdmin({ adminConfigured, initialContent, updated: initialUpd
   const previewHref = previewLinks[activeKey];
 
   useEffect(() => {
+    let saved = "";
     try {
-      const saved = window.sessionStorage.getItem("palawan-odyssey-studio-token");
-      if (saved) {
-        setToken(saved);
-        void refresh(saved);
-      }
+      saved = window.sessionStorage.getItem("palawan-odyssey-studio-token") ?? "";
+      if (saved) setToken(saved);
     } catch {
       // Browser storage may be unavailable.
     }
+    void refresh(saved, true);
     setReady(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  function bearer(value = token) {
-    return { Authorization: `Bearer ${value}` };
+  function bearer(value = token): Record<string, string> {
+    return value ? { Authorization: `Bearer ${value}` } : {};
   }
 
-  async function refresh(value = token) {
-    if (!value) return;
+  async function refresh(value = token, quiet = false) {
     try {
       const response = await fetch("/api/admin/content", { headers: bearer(value), cache: "no-store" });
       const data = await response.json() as { ok?: boolean; error?: string; content?: SiteContent; defaults?: SiteContent; updated?: Record<string, string> };
       if (!response.ok || !data.ok || !data.content) {
         setUnlocked(false);
-        setError(data.error ?? "Could not load the CMS.");
+        if (!quiet) setError(data.error ?? "Could not load the CMS.");
         return;
       }
       setContent(data.content);
@@ -263,7 +261,7 @@ export function SiteAdmin({ adminConfigured, initialContent, updated: initialUpd
       setError("");
       setNotice("Content loaded from the live site defaults and saved overrides.");
     } catch {
-      setError("Could not reach the site content API.");
+      if (!quiet) setError("Could not reach the site content API.");
     }
   }
 

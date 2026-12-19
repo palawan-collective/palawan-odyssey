@@ -247,6 +247,10 @@ public internet.
   `@neondatabase/serverless` HTTP driver
 - **Domain:** `palawancollective.com` attached as a Worker custom domain;
   `www` redirects to the apex via a zone redirect rule
+- **Access:** Cloudflare Access protects `/admin*`, `/studio*`, `/api/admin*`
+  and `/api/studio*` (email one-time PIN, reusable "Allow David" policy). The
+  app accepts an Access-authenticated request as well as the bearer token, so
+  editors never paste a token when Access is in front.
 - **Compatibility flags:** `nodejs_compat`, `nodejs_compat_populate_process_env`
 
 Deploy:

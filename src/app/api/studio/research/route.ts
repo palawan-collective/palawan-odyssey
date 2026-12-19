@@ -1,7 +1,8 @@
-import { randomInt, timingSafeEqual } from "node:crypto";
+import { randomInt } from "node:crypto";
 import { and, desc, eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/db";
+import { adminTokenConfigured, hasAccessIdentity, isAdminRequest } from "@/lib/admin-auth";
 import { getAgentConfig } from "@/lib/agent-config";
 import {
   agentRuns,
@@ -81,8 +82,8 @@ type Annotation = {
 const requestWindows = new Map<string, { startedAt: number; count: number }>();
 
 function authFailure(request: Request): NextResponse | null {
-  const expected = process.env.EDITORIAL_ADMIN_TOKEN;
-  if (!expected || expected.length < 24) {
+  if (isAdminRequest(request)) return null;
+  if (!adminTokenConfigured() && !hasAccessIdentity(request)) {
     return NextResponse.json(
       {
         ok: false,
@@ -92,19 +93,10 @@ function authFailure(request: Request): NextResponse | null {
       { status: 503 },
     );
   }
-
-  const header = request.headers.get("authorization") ?? "";
-  const candidate = header.startsWith("Bearer ") ? header.slice(7) : "";
-  const a = Buffer.from(candidate);
-  const b = Buffer.from(expected);
-  const matches = a.length === b.length && timingSafeEqual(a, b);
-  if (!matches) {
-    return NextResponse.json(
-      { ok: false, error: "Enter the editorial access token configured for this server." },
-      { status: 401 },
-    );
-  }
-  return null;
+  return NextResponse.json(
+    { ok: false, error: "Enter the editorial access token configured for this server." },
+    { status: 401 },
+  );
 }
 
 function consumeRateLimit(request: Request): boolean {

@@ -1,22 +1,12 @@
-import { timingSafeEqual } from "node:crypto";
 import { eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/db";
 import { siteContent } from "@/db/schema";
+import { adminTokenConfigured, hasAccessIdentity, isAdminRequest } from "@/lib/admin-auth";
 import { defaultSiteContent, type SiteContentKey, getSiteContent } from "@/lib/site-content";
 import { validateBranding } from "@/lib/branding";
 
 export const runtime = "nodejs";
-
-function isAuthorized(request: Request): boolean {
-  const expected = process.env.EDITORIAL_ADMIN_TOKEN;
-  if (!expected || expected.length < 24) return false;
-  const header = request.headers.get("authorization") ?? "";
-  const candidate = header.startsWith("Bearer ") ? header.slice(7) : "";
-  const actual = Buffer.from(candidate);
-  const secret = Buffer.from(expected);
-  return actual.length === secret.length && timingSafeEqual(actual, secret);
-}
 
 function shapeMatches(template: unknown, candidate: unknown, path = "content"): string | null {
   if (Array.isArray(template)) {
@@ -54,10 +44,12 @@ function getContentKey(value: unknown): SiteContentKey | null {
 }
 
 export async function GET(request: Request) {
-  if (!process.env.EDITORIAL_ADMIN_TOKEN || process.env.EDITORIAL_ADMIN_TOKEN.length < 24) {
-    return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
+  if (!isAdminRequest(request)) {
+    if (!adminTokenConfigured() && !hasAccessIdentity(request)) {
+      return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
+    }
+    return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
   }
-  if (!isAuthorized(request)) return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
 
   try {
     const [content, savedRows] = await Promise.all([
@@ -73,10 +65,12 @@ export async function GET(request: Request) {
 }
 
 export async function PUT(request: Request) {
-  if (!process.env.EDITORIAL_ADMIN_TOKEN || process.env.EDITORIAL_ADMIN_TOKEN.length < 24) {
-    return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
+  if (!isAdminRequest(request)) {
+    if (!adminTokenConfigured() && !hasAccessIdentity(request)) {
+      return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
+    }
+    return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
   }
-  if (!isAuthorized(request)) return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
 
   let body: { key?: unknown; value?: unknown };
   try {
@@ -128,10 +122,12 @@ export async function PUT(request: Request) {
 }
 
 export async function DELETE(request: Request) {
-  if (!process.env.EDITORIAL_ADMIN_TOKEN || process.env.EDITORIAL_ADMIN_TOKEN.length < 24) {
-    return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
+  if (!isAdminRequest(request)) {
+    if (!adminTokenConfigured() && !hasAccessIdentity(request)) {
+      return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
+    }
+    return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
   }
-  if (!isAuthorized(request)) return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
 
   let body: { key?: unknown };
   try {

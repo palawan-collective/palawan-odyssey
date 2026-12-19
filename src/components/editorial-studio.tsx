@@ -93,25 +93,23 @@ export function EditorialStudio({
   const selectedTarget = targetList.find((item) => item.slug === slug) ?? targetList[0];
 
   useEffect(() => {
+    let saved = "";
     try {
-      const saved = window.sessionStorage.getItem(TOKEN_KEY);
-      if (saved) {
-        setToken(saved);
-        void loadDrafts(saved, true);
-      }
+      saved = window.sessionStorage.getItem(TOKEN_KEY) ?? "";
+      if (saved) setToken(saved);
     } catch {
       // Session storage can be unavailable in hardened browser contexts.
     }
+    void loadDrafts(saved, true);
     setTokenReady(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  function authorization(candidate = token) {
-    return { Authorization: `Bearer ${candidate}` };
+  function authorization(candidate = token): Record<string, string> {
+    return candidate ? { Authorization: `Bearer ${candidate}` } : {};
   }
 
   async function loadDrafts(candidate = token, quiet = false) {
-    if (!candidate) return;
     try {
       const response = await fetch("/api/studio/research", {
         headers: authorization(candidate),

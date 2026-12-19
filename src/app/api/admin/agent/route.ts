@@ -1,28 +1,18 @@
-import { timingSafeEqual } from "node:crypto";
 import { desc, eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/db";
 import { agentConfig, agentRuns } from "@/db/schema";
+import { adminTokenConfigured, hasAccessIdentity, isAdminRequest } from "@/lib/admin-auth";
 import { encryptSecret, getAgentConfig } from "@/lib/agent-config";
 
 export const runtime = "nodejs";
 
-function isAuthorized(request: Request) {
-  const expected = process.env.EDITORIAL_ADMIN_TOKEN;
-  if (!expected || expected.length < 24) return false;
-  const header = request.headers.get("authorization") ?? "";
-  const candidate = header.startsWith("Bearer ") ? header.slice(7) : "";
-  const a = Buffer.from(candidate);
-  const b = Buffer.from(expected);
-  return a.length === b.length && timingSafeEqual(a, b);
-}
-
 function adminError(request: Request) {
-  if (!process.env.EDITORIAL_ADMIN_TOKEN || process.env.EDITORIAL_ADMIN_TOKEN.length < 24) {
+  if (isAdminRequest(request)) return null;
+  if (!adminTokenConfigured() && !hasAccessIdentity(request)) {
     return NextResponse.json({ ok: false, error: "EDITORIAL_ADMIN_TOKEN is not configured." }, { status: 503 });
   }
-  if (!isAuthorized(request)) return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
-  return null;
+  return NextResponse.json({ ok: false, error: "Unauthorized." }, { status: 401 });
 }
 
 function isFreeModel(model: string) {
