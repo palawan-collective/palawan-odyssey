@@ -1,0 +1,279 @@
+export type BrandingRecord = {
+  /** Data URL of the uploaded logo (SVG, PNG or WebP). */
+  logoDataUrl: string;
+  logoFileName: string;
+  logoMime: string;
+  logoBytes: number;
+  logoWidth: number | null;
+  logoHeight: number | null;
+  showInHero: boolean;
+  heroSize: number;
+  headerSize: number;
+  footerSize: number;
+};
+
+export const defaultBranding: BrandingRecord = {
+  logoDataUrl: "",
+  logoFileName: "",
+  logoMime: "",
+  logoBytes: 0,
+  logoWidth: null,
+  logoHeight: null,
+  showInHero: false,
+  heroSize: 240,
+  headerSize: 40,
+  footerSize: 168,
+};
+
+export const SIZE_LIMITS = {
+  header: { min: 28, max: 80, label: "Header mark" },
+  footer: { min: 120, max: 320, label: "Footer lockup" },
+  hero: { min: 120, max: 520, label: "Hero logo" },
+} as const;
+
+export const MAX_LOGO_BYTES = 900_000;
+
+export const ACCEPTED_MIME = [
+  "image/svg+xml",
+  "image/png",
+  "image/webp",
+] as const;
+
+export function describeMime(mime: string) {
+  if (mime === "image/svg+xml") return "SVG";
+  if (mime === "image/png") return "PNG";
+  if (mime === "image/webp") return "WebP";
+  return mime;
+}
+
+/**
+ * Reads the alpha channel of a raster logo from its header bytes. SVG is
+ * treated as transparent by default because its fills are editable vector art.
+ */
+export function checkTransparency(
+  mime: string,
+  bytes: Uint8Array,
+): { transparent: boolean; reason: string } {
+  if (mime === "image/svg+xml") {
+    const source = new TextDecoder().decode(bytes);
+    const hasBackground = /<rect[^>]+fill="(?!none)[^"]+"/i.test(source);
+    return {
+      transparent: true,
+      reason: hasBackground
+        ? "SVG detected. It is transparent by default, but this file paints a filled rectangle — confirm it does not cover the mark with a solid panel."
+        : "SVG detected. Vector artwork has a transparent background by default.",
+    };
+  }
+
+  if (mime === "image/png") {
+    // Colour types 4 and 6 carry alpha; palette PNGs express transparency with
+    // a tRNS chunk, so the chunk marker is checked as well.
+    const colorType = bytes[25];
+    const source = Buffer.from(bytes).toString("latin1");
+    const hasTransparencyChunk = source.includes("tRNS");
+    const transparent = colorType === 4 || colorType === 6 || hasTransparencyChunk;
+    return {
+      transparent,
+      reason: transparent
+        ? "PNG detected with transparency — the background is clear."
+        : "This PNG is fully opaque. It will show a visible block behind the logo. Export with a transparent background (PNG-24 with alpha).",
+    };
+  }
+
+  if (mime === "image/webp") {
+    const chunk = String.fromCharCode(...bytes.slice(12, 16));
+    const alpha =
+      chunk === "VP8L" ||
+      (chunk === "VP8X" && ((bytes[20] ?? 0) & 0b00010000) !== 0);
+    return {
+      transparent: alpha,
+      reason: alpha
+        ? "WebP detected with transparency support."
+        : "This WebP has no alpha channel. Export a transparent WebP or PNG.",
+    };
+  }
+
+  return { transparent: false, reason: "Unsupported file format." };
+}
+
+export async function readLogoFile(file: File): Promise<
+  | { ok: true; branding: BrandingRecord; transparency: { transparent: boolean; reason: string } }
+  | { ok: false; error: string }
+> {
+  if (!(ACCEPTED_MIME as readonly string[]).includes(file.type)) {
+    return {
+      ok: false,
+      error: "Use an SVG, transparent PNG or transparent WebP file. Other formats cannot hold a transparent background reliably.",
+    };
+  }
+  if (file.size > MAX_LOGO_BYTES) {
+    return {
+      ok: false,
+      error: `The file is ${(file.size / 1024 / 1024).toFixed(1)} MB. Keep the logo under ${MAX_LOGO_BYTES / 1024 / 1024} MB so it loads instantly.`,
+    };
+  }
+
+  const buffer = new Uint8Array(await file.arrayBuffer());
+  const header = buffer.slice(0, 64);
+  const isSvg = file.type === "image/svg+xml";
+  const isPng =
+    file.type === "image/png" &&
+    buffer[0] === 0x89 &&
+    String.fromCharCode(...buffer.slice(1, 4)) === "PNG";
+  const isWebp =
+    file.type === "image/webp" &&
+    String.fromCharCode(...buffer.slice(0, 4)) === "RIFF" &&
+    String.fromCharCode(...buffer.slice(8, 12)) === "WEBP";
+
+  if (!isSvg && !isPng && !isWebp) {
+    return { ok: false, error: "The file contents do not match its type. Re-export the logo and try again." };
+  }
+
+  const dimensions = await readDimensions(file);
+  const canvasReport =
+    file.type === "image/svg+xml" ? null : await detectAlphaByRendering(file);
+  const transparency = canvasReport ?? checkTransparency(file.type, buffer);
+
+  return {
+    ok: true,
+    transparency,
+    branding: {
+      logoDataUrl: await readFileAsDataUrl(file),
+      logoFileName: file.name.slice(0, 120),
+      logoMime: file.type,
+      logoBytes: file.size,
+      logoWidth: dimensions.width,
+      logoHeight: dimensions.height,
+      showInHero: false,
+      heroSize: 240,
+      headerSize: 40,
+      footerSize: 168,
+    },
+  };
+}
+
+function readFileAsDataUrl(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result));
+    reader.onerror = () => reject(new Error("The file could not be read."));
+    reader.readAsDataURL(file);
+  });
+}
+
+/**
+ * Definitive transparency check for raster files: render the uploaded image to a
+ * canvas and sample the alpha channel. Parsing headers misses palette PNGs that
+ * use a tRNS chunk, so rendering is the reliable test.
+ */
+function detectAlphaByRendering(
+  file: File,
+): Promise<{ transparent: boolean; reason: string } | null> {
+  return new Promise((resolve) => {
+    const url = URL.createObjectURL(file);
+    const image = new Image();
+    image.onload = () => {
+      try {
+        const size = 96;
+        const canvas = document.createElement("canvas");
+        canvas.width = size;
+        canvas.height = size;
+        const context = canvas.getContext("2d", { willReadFrequently: true });
+        if (!context) {
+          URL.revokeObjectURL(url);
+          resolve(null);
+          return;
+        }
+        context.clearRect(0, 0, size, size);
+        context.drawImage(image, 0, 0, size, size);
+        const pixels = context.getImageData(0, 0, size, size).data;
+        let transparentPixels = 0;
+        for (let index = 3; index < pixels.length; index += 4) {
+          if (pixels[index] < 250) transparentPixels += 1;
+        }
+        URL.revokeObjectURL(url);
+        const transparent = transparentPixels > 12;
+        resolve({
+          transparent,
+          reason: transparent
+            ? `${describeMime(file.type)} checked pixel by pixel: the background is transparent, so the mark sits cleanly on any surface.`
+            : `${describeMime(file.type)} checked pixel by pixel: the background is fully opaque. It will show a visible block behind the logo on navy and photography — export it with transparency.`,
+        });
+      } catch {
+        URL.revokeObjectURL(url);
+        resolve(null);
+      }
+    };
+    image.onerror = () => {
+      URL.revokeObjectURL(url);
+      resolve(null);
+    };
+    image.src = url;
+  });
+}
+
+function readDimensions(
+  file: File,
+): Promise<{ width: number | null; height: number | null }> {
+  return new Promise((resolve) => {
+    const url = URL.createObjectURL(file);
+    const image = new Image();
+    image.onload = () => {
+      URL.revokeObjectURL(url);
+      resolve({ width: image.naturalWidth || null, height: image.naturalHeight || null });
+    };
+    image.onerror = () => {
+      URL.revokeObjectURL(url);
+      resolve({ width: null, height: null });
+    };
+    image.src = url;
+  });
+}
+
+/**
+ * Server-side guard for uploaded SVG. Files are displayed through an <img>
+ * element, so scripts do not execute, but malformed or hostile markup is still
+ * rejected rather than stored.
+ */
+export function sanitizeSvg(source: string): string | null {
+  const lowered = source.toLowerCase();
+  const blocked = ["<script", "javascript:", "onload=", "onerror=", "onclick=", "foreignobject", "data:text/html"];
+  if (blocked.some((token) => lowered.includes(token))) return null;
+  return source;
+}
+
+export function validateBranding(value: unknown): string | null {
+  if (typeof value !== "object" || value === null) return "Branding settings must be an object.";
+  const record = value as Record<string, unknown>;
+
+  for (const key of Object.keys(defaultBranding)) {
+    if (!(key in record)) return `Branding is missing the ${key} field.`;
+  }
+
+  const dataUrl = record.logoDataUrl;
+  if (typeof dataUrl !== "string") return "Logo data must be text.";
+  if (dataUrl.length > 0) {
+    const match = /^data:(image\/svg\+xml|image\/png|image\/webp);base64,([A-Za-z0-9+/=]+)$/.exec(dataUrl);
+    if (!match) return "The logo must be an SVG, PNG or WebP data URL.";
+    if (match[2].length > MAX_LOGO_BYTES * 1.4) return "The encoded logo is too large.";
+    if (match[1] === "image/svg+xml") {
+      try {
+        const decoded = Buffer.from(match[2], "base64").toString("utf8");
+        if (!sanitizeSvg(decoded)) return "This SVG contains active or external content and cannot be used.";
+      } catch {
+        return "The SVG could not be decoded.";
+      }
+    }
+    if (record.logoMime !== match[1]) return "The logo file type does not match its data.";
+  }
+
+  for (const key of ["headerSize", "footerSize", "heroSize"] as const) {
+    const value = Number(record[key]);
+    const limit = SIZE_LIMITS[key === "headerSize" ? "header" : key === "footerSize" ? "footer" : "hero"];
+    if (!Number.isFinite(value) || value < limit.min || value > limit.max) {
+      return `${limit.label} must be between ${limit.min}px and ${limit.max}px.`;
+    }
+  }
+
+  return null;
+}
