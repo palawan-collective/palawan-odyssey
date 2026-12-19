@@ -234,6 +234,29 @@ export async function POST(request: Request) {
         cache: "no-store",
       });
       if (!modelResponse.ok) throw new Error(`OpenRouter model catalog check failed (${modelResponse.status}).`);
+      // A real one-token completion proves the selected model answers, not just
+      // that the key is valid.
+      const chatResponse = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${settings.openRouterApiKey}`,
+          "Content-Type": "application/json",
+          "HTTP-Referer": process.env.NEXT_PUBLIC_SITE_URL ?? "https://palawancollective.com",
+          "X-OpenRouter-Title": "Palawan Collective Admin",
+        },
+        body: JSON.stringify({
+          model,
+          messages: [{ role: "user", content: "Reply with OK." }],
+          max_tokens: 1,
+        }),
+        signal: AbortSignal.timeout(30_000),
+        cache: "no-store",
+      });
+      if (!chatResponse.ok) {
+        const detail = (await chatResponse.text()).slice(0, 300);
+        throw new Error(`Model ${model} did not respond (${chatResponse.status}): ${detail}`);
+      }
+      remoteName = `${remoteName} · ${model} responded`;
     } else {
       if (!settings.localBaseUrl) throw new Error("Set a local model URL in Agent Controls first.");
       const base = settings.localBaseUrl.replace(/\/+$/, "");
@@ -244,6 +267,23 @@ export async function POST(request: Request) {
       if (!response.ok) throw new Error(`Local model endpoint returned ${response.status}. Ensure Ollama/LM Studio is reachable from the Next.js server.`);
       const data = await response.json() as { data?: Array<{ id?: string; name?: string }> };
       remoteName = (data.data ?? []).map((entry) => entry.id ?? entry.name ?? "").filter(Boolean).slice(0, 12).join(", ") || "Local OpenAI-compatible endpoint";
+      const chatUrl = base.endsWith("/v1") ? `${base}/chat/completions` : `${base}/v1/chat/completions`;
+      const chatResponse = await fetch(chatUrl, {
+        method: "POST",
+        headers: { ...headers, "Content-Type": "application/json" },
+        body: JSON.stringify({
+          model: settings.localModel,
+          messages: [{ role: "user", content: "Reply with OK." }],
+          max_tokens: 1,
+        }),
+        signal: AbortSignal.timeout(30_000),
+        cache: "no-store",
+      });
+      if (!chatResponse.ok) {
+        const detail = (await chatResponse.text()).slice(0, 300);
+        throw new Error(`Local model ${settings.localModel} did not respond (${chatResponse.status}): ${detail}`);
+      }
+      remoteName = `${remoteName} · ${settings.localModel} responded`;
     }
   } catch (error) {
     status = "error";

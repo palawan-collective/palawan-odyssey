@@ -67,6 +67,7 @@ export function AgentControls({ token }: { token: string }) {
   const [testMessage, setTestMessage] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [refreshing, setRefreshing] = useState(false);
   const [paidAcknowledged, setPaidAcknowledged] = useState(false);
 
   async function load() {
@@ -95,8 +96,21 @@ export function AgentControls({ token }: { token: string }) {
     setConfig((current) => current ? { ...current, [key]: value } : current);
   }
 
+  async function refreshModels() {
+    setRefreshing(true);
+    setError("");
+    try {
+      await load();
+      setTestMessage("Model catalog refreshed from OpenRouter.");
+    } finally {
+      setRefreshing(false);
+    }
+  }
+
   async function save() {
     if (!config) return;
+    const keyEntered = Boolean(openRouterKey);
+    const provider = config.provider;
     setBusy(true);
     setError("");
     setTestMessage("");
@@ -116,7 +130,11 @@ export function AgentControls({ token }: { token: string }) {
       setOpenRouterKey("");
       setLocalApiKey("");
       setTestMessage(data.message ?? "Agent settings saved securely.");
-      await load();
+      if (keyEntered && provider === "openrouter") {
+        await testConnection();
+      } else {
+        await load();
+      }
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Could not save agent settings.");
     } finally {
@@ -156,6 +174,15 @@ export function AgentControls({ token }: { token: string }) {
 
   const selectedModel = models.find((model) => model.id === config.model);
   const selectedFree = config.provider === "openrouter" && (config.model === "openrouter/free" || Boolean(selectedModel?.free));
+  const connectionState = config.connectionStatus?.status;
+  const lightClass =
+    connectionState === "connected"
+      ? "bg-forest shadow-[0_0_6px_rgba(49,72,60,0.55)]"
+      : connectionState === "error"
+        ? "bg-[#9b3b2f]"
+        : "bg-navy/25";
+  const lightLabel =
+    connectionState === "connected" ? "Model online" : connectionState === "error" ? "Model test failed" : "Not tested";
 
   return (
     <section id="agent-controls" className="border border-navy/10 bg-white p-5 sm:p-7 lg:p-8">
@@ -196,7 +223,13 @@ export function AgentControls({ token }: { token: string }) {
 
       <div className="mt-7 grid gap-8 xl:grid-cols-12">
         <div className="xl:col-span-7">
-          <p className="eyebrow text-[8px] text-navy/45">Model and provider</p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p className="eyebrow text-[8px] text-navy/45">Model and provider</p>
+            <span className="inline-flex items-center gap-1.5" title={config.connectionStatus?.message ?? "Run a connection test to check the model."}>
+              <span className={`h-2 w-2 rounded-full ${lightClass}`} aria-hidden />
+              <span className="font-label text-[8px] uppercase tracking-[0.14em] text-navy/45">{lightLabel}</span>
+            </span>
+          </div>
           <div className="mt-3 grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="agent-provider" className="field-label">Provider</label>
@@ -207,7 +240,17 @@ export function AgentControls({ token }: { token: string }) {
             </div>
             {config.provider === "openrouter" ? (
               <div>
-                <label htmlFor="agent-model" className="field-label">Available models · free and paid</label>
+                <div className="flex items-center justify-between gap-3">
+                  <label htmlFor="agent-model" className="field-label">Free model</label>
+                  <button
+                    type="button"
+                    onClick={() => void refreshModels()}
+                    disabled={refreshing || busy}
+                    className="font-label text-[8px] uppercase tracking-[0.14em] text-gold-deep hover:underline disabled:opacity-40"
+                  >
+                    {refreshing ? "Refreshing…" : "Refresh models"}
+                  </button>
+                </div>
                 <select id="agent-model" value={config.model} onChange={(event) => { update("model", event.target.value); setPaidAcknowledged(false); }} className="field">
                   <option value="openrouter/free">OpenRouter Free Models Router · Free</option>
                   <optgroup label="Free model variants">
