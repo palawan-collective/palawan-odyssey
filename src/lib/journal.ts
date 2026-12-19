@@ -10,11 +10,15 @@ export type JournalArticle = {
   image: Photo;
   pullQuote: string;
   body: string[];
+  /** Slugs connecting this story to the destination and retreat records. */
+  destinationSlugs?: string[];
+  retreatSlugs?: string[];
 };
 
 export const journal: JournalArticle[] = [
   {
     slug: "discovering-the-islands-of-palawan",
+    destinationSlugs: ["puerto-princesa", "el-nido", "coron"],
     title: "Discovering the Islands of Palawan",
     dek: "Palawan is not one destination. It is an archipelago of islands, hidden lagoons and quiet coves — and it rewards a traveller who goes slowly.",
     category: "Island Guide",
@@ -33,6 +37,7 @@ export const journal: JournalArticle[] = [
   },
   {
     slug: "the-art-of-the-private-island-escape",
+    retreatSlugs: ["amanpulo", "ariara-island"],
     title: "The Art of the Private Island Escape",
     dek: "On exclusive islands, the luxury is not the room. It is the fact that the beach belongs to you.",
     category: "Essay",
@@ -51,6 +56,7 @@ export const journal: JournalArticle[] = [
   },
   {
     slug: "beyond-el-nido-the-quiet-beauty-of-taytay",
+    destinationSlugs: ["taytay"],
     title: "Beyond El Nido: The Quiet Beauty of Taytay",
     dek: "South of the famous bay, a town where the islands are private and the days are shaped by the tide.",
     category: "Destinations",
@@ -69,6 +75,7 @@ export const journal: JournalArticle[] = [
   },
   {
     slug: "a-guide-to-the-lagoons-of-coron",
+    destinationSlugs: ["coron"],
     title: "A Guide to the Lagoons of Coron",
     dek: "Clear lakes inside limestone cliffs, a reef line and the history of the wrecks below.",
     category: "Island Guide",
@@ -87,6 +94,7 @@ export const journal: JournalArticle[] = [
   },
   {
     slug: "slow-living-in-port-barton",
+    destinationSlugs: ["port-barton"],
     title: "Slow Living in Port Barton",
     dek: "Jungle, a long beach and the pleasure of having nowhere else to be.",
     category: "Journal",

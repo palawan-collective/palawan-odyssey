@@ -1,0 +1,79 @@
+[
+  {
+    "key": "retreatProfile:princesa-garden-island-resort",
+    "profile": {
+      "slug": "princesa-garden-island-resort",
+      "links": [
+        {
+          "label": "Official website",
+          "href": "https://www.princesagardenisland.com",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/princesagarden",
+          "kind": "facebook",
+          "verified": true
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/princesagarden",
+          "kind": "instagram",
+          "verified": true
+        },
+        {
+          "label": "TikTok",
+          "href": "https://www.tiktok.com/@princesagarden",
+          "kind": "tiktok",
+          "verified": true
+        }
+      ],
+      "accommodation": [
+        "Water Villas",
+        "Pool Access Rooms",
+        "Themed Family Rooms"
+      ],
+      "facilities": [
+        "Six dining outlets",
+        "Expansive pools and a mini waterpark",
+        "Indoor playground, game center and KTV",
+        "Sandbar and a two-level gym",
+        "Hilot Spa",
+        "Event venues for up to 500 guests, plus a chapel"
+      ],
+      "dining": [
+        "Six dining outlets on the property"
+      ],
+      "access": [
+        "Caniguiran, Barangay Bancao-Bancao, Puerto Princesa, Palawan 5300",
+        "Puerto Princesa is served by Puerto Princesa International Airport (PPS)"
+      ],
+      "contact": [
+        "Room reservations: (+63) 917 873 9574 · (+63) 918 967 5132",
+        "Events: (+63) 926 741 4072 · (+63) 906 587 7300",
+        "WhatsApp: +63 917 873 9574"
+      ],
+      "sustainability": [],
+      "sources": [
+        {
+          "title": "Princesa Garden Island Resort & Spa",
+          "publisher": "Official property website",
+          "href": "https://www.princesagardenisland.com/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Contact Us",
+          "publisher": "Princesa Garden Island Resort & Spa",
+          "href": "https://www.princesagardenisland.com/contact-us/",
+          "checked": "2026-12-19"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Princesa Garden Island Resort & Spa, Puerto Princesa",
+        "description": "Water villas, family rooms, six dining outlets, pools, a mini waterpark and Hilot Spa at Puerto Princesa's garden resort."
+      }
+    }
+  }
+]

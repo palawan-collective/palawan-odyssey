@@ -4,8 +4,10 @@ import { notFound } from "next/navigation";
 import { PageFooterNav } from "@/components/page-footer-nav";
 import { PublishedResearchNotes } from "@/components/published-research-notes";
 import { DestinationGuideSections } from "@/components/destination-guide";
+import { DestinationProfileCard } from "@/components/destination-profile-card";
 import { Photo } from "@/components/photo";
 import { SaveButton } from "@/components/save-button";
+import { getDestinationProfile } from "@/lib/profiles";
 import { getSiteContent } from "@/lib/site-content";
 
 export const dynamic = "force-dynamic";
@@ -22,12 +24,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const content = await getSiteContent();
   const destination = content.destinationsData.find((item) => item.slug === slug);
   if (!destination) return { title: "Destination not found" };
+  const profile = await getDestinationProfile(slug);
+  const description = profile.seo.description || destination.intro;
   return {
-    title: destination.name,
-    description: destination.intro,
+    title: profile.seo.title || destination.name,
+    description,
     openGraph: {
       title: `${destination.name}, Palawan — Palawan Collective`,
-      description: destination.intro,
+      description,
     },
   };
 }
@@ -41,6 +45,8 @@ export default async function DestinationPage({ params }: Props) {
 
   const related = content.retreatsData.filter((retreat) => retreat.destinationSlug === destination.slug);
   const guide = content.destinationGuidesData[destination.slug];
+  const profile = await getDestinationProfile(destination.slug);
+  const relatedJournal = content.journalData.filter((article) => article.destinationSlugs?.includes(destination.slug));
   const index = destinations.findIndex((item) => item.slug === destination.slug);
   const prev = destinations[(index - 1 + destinations.length) % destinations.length];
   const next = destinations[(index + 1) % destinations.length];
@@ -141,6 +147,14 @@ export default async function DestinationPage({ params }: Props) {
       </section>
 
       {guide ? <DestinationGuideSections destination={destination} guide={guide} /> : null}
+
+      <DestinationProfileCard
+        destination={destination}
+        guide={guide}
+        profile={profile}
+        retreats={related}
+        journal={relatedJournal}
+      />
 
       <PublishedResearchNotes targetKind="destination" targetSlug={destination.slug} />
 

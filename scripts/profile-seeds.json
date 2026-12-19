@@ -1,0 +1,500 @@
+[
+  {
+    "key": "destinationProfile:puerto-princesa",
+    "profile": {
+      "slug": "puerto-princesa",
+      "links": [
+        {
+          "label": "City Tourism Office",
+          "href": "https://citytourism.puertoprincesa.ph/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        }
+      ],
+      "gallery": [
+        "38127493",
+        "6877689",
+        "29000009"
+      ],
+      "transport": [
+        "Puerto Princesa International Airport (PPS) is the main air gateway for central Palawan.",
+        "The city is the southern start of the 14-day northbound passage; road transfers continue to Taytay, El Nido and Coron.",
+        "The Underground River lies in Sabang on the west coast and needs a full-day round trip from the city."
+      ],
+      "visitorInfo": [
+        "Underground River entry is managed and permit-based. Confirm current permits, fees and rules with the City Tourism Office before travelling.",
+        "Plaza Cuartel is a Second World War site with an NHCP historical marker; it asks for quiet attention rather than a quick photo stop.",
+        "Protected areas and community sites have their own access rules. Check current local guidance before you go."
+      ],
+      "bestSeason": "Dry months are generally December–May; the west coast is wetter from June–November. Confirm current conditions and park closures before travel.",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "City history",
+          "publisher": "City Tourism Office of Puerto Princesa",
+          "href": "https://citytourism.puertoprincesa.ph/history/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Historical landmarks",
+          "publisher": "City Tourism Office of Puerto Princesa",
+          "href": "https://citytourism.puertoprincesa.ph/historical-landmarks/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "City tour and attractions",
+          "publisher": "City Tourism Office of Puerto Princesa",
+          "href": "https://citytourism.puertoprincesa.ph/city-tour/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Puerto-Princesa Subterranean River National Park",
+          "publisher": "UNESCO World Heritage Centre",
+          "href": "https://whc.unesco.org/en/list/652/",
+          "checked": "2026-12-19"
+        },
+        {
+          "title": "Plaza Cuartel historical marker",
+          "publisher": "National Historical Commission of the Philippines",
+          "href": "https://memory.nhcp.gov.ph/historical-sites/plaza-cuartel/",
+          "checked": "2026-12-19"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Puerto Princesa, Palawan — Underground River, Heritage & Island Coast",
+        "description": "Palawan's capital and the southern start of the northbound passage: the Underground River, Plaza Cuartel heritage, Honda Bay and the island coast around it."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:taytay",
+    "profile": {
+      "slug": "taytay",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "Taytay destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/taytay",
+          "checked": null
+        },
+        {
+          "title": "Kutang Santa Isabel historical marker",
+          "publisher": "National Historical Commission of the Philippines",
+          "href": "http://nhcphistoricsites.blogspot.com/2011/10/kutang-santa-isabel.html",
+          "checked": null
+        },
+        {
+          "title": "Palawan destination and attraction listings",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Taytay, Palawan",
+        "description": "Taytay was never just a point between Puerto Princesa and El Nido. A stone fort still faces its bay; beyond it, a deep sound, freshwater lake and island settlements keep the coast in motion."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:san-vicente",
+    "profile": {
+      "slug": "san-vicente",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Municipality of San Vicente",
+          "href": "https://sanvicentepalawan.gov.ph/",
+          "kind": "website",
+          "verified": false
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "San Vicente: Kasaysayang Lokal / Local History",
+          "publisher": "Municipal Government of San Vicente",
+          "href": "https://sanvicentepalawan.gov.ph/wp-content/uploads/2026/03/San-Vicente-Kasaysayang-Lokal_Final-Edited.pdf",
+          "checked": null
+        },
+        {
+          "title": "Republic Act No. 5821 (1969), creating San Vicente",
+          "publisher": "Lawphil Project, Arellano Law Foundation",
+          "href": "https://lawphil.net/statutes/repacts/ra1969/ra_5821_1969.html",
+          "checked": null
+        },
+        {
+          "title": "San Vicente population and barangay profile",
+          "publisher": "Philippine Statistics Authority, MIMAROPA",
+          "href": "https://rssomimaropa.psa.gov.ph/system/files/publication/2025%20CIF%20-%20Palawan.pdf",
+          "checked": null
+        },
+        {
+          "title": "San Vicente Flagship Tourism Enterprise Zone master plan summary",
+          "publisher": "Tourism Infrastructure and Enterprise Zone Authority",
+          "href": "https://tieza.gov.ph/wp-content/uploads/2015/11/Executive-Summary-of-Tourism-Master-Plans-of-San-Vicente-Flagship-Tourism-Enterprise-Zone.pdf",
+          "checked": null
+        },
+        {
+          "title": "San Vicente destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/san%20vicente",
+          "checked": null
+        },
+        {
+          "title": "Rhythm of the Sea: Coastal Environmental Profile of San Vicente",
+          "publisher": "One Ocean / San Vicente coastal profile",
+          "href": "http://oneocean.org/download/20000126/chapter4.pdf",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "San Vicente, Palawan",
+        "description": "San Vicente's story is written across its villages: Tagbanua places, Cuyonon and Agutaynen arrivals, a muddy sitio called Malagnang, and a coastline where fishing, farming and the sea still set the pace."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:port-barton",
+    "profile": {
+      "slug": "port-barton",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Municipality of San Vicente",
+          "href": "https://sanvicentepalawan.gov.ph/",
+          "kind": "website",
+          "verified": false
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "Port Barton visitor information",
+          "publisher": "Municipal Government of San Vicente",
+          "href": "https://sanvicentepalawan.gov.ph/port-barton/",
+          "checked": null
+        },
+        {
+          "title": "San Vicente destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/san%20vicente",
+          "checked": null
+        },
+        {
+          "title": "Rhythm of the Sea: Coastal Environmental Profile of San Vicente",
+          "publisher": "One Ocean / San Vicente coastal profile",
+          "href": "http://oneocean.org/download/20000126/chapter4.pdf",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Port Barton, Palawan",
+        "description": "Port Barton is a barangay in San Vicente, not a standalone municipality. Its story begins with a Tagbanua coastal settlement and continues through a sheltered bay, reef routes and the quiet work of a village that lives beside the sea."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:el-nido",
+    "profile": {
+      "slug": "el-nido",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        },
+        {
+          "label": "Municipality of El Nido",
+          "href": "https://elnido.gov.ph/",
+          "kind": "website",
+          "verified": false
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "History of El Nido",
+          "publisher": "Municipal Government of El Nido",
+          "href": "https://elnido.gov.ph/history/",
+          "checked": null
+        },
+        {
+          "title": "El Nido archaeology expands to Sibaltan",
+          "publisher": "Municipal Government of El Nido",
+          "href": "https://elnido.gov.ph/el-nido-archaeology-expands-to-sibaltan-open-site/",
+          "checked": null
+        },
+        {
+          "title": "Barangay Mabini cultural sites: Canovas Ruins, Barriong Lagi and Pinagkulitan Cave",
+          "publisher": "Municipal Government of El Nido",
+          "href": "https://elnido.gov.ph/canovas-ruins-idineklara-bilang-barangay-tourism-site-ng-mabini/",
+          "checked": null
+        },
+        {
+          "title": "Seven Wonders of El Nido: regulated island-hopping routes",
+          "publisher": "Municipal Government of El Nido",
+          "href": "https://elnido.gov.ph/seven-7-wonders-of-el-nido-rebranding-tours-abcd/",
+          "checked": null
+        },
+        {
+          "title": "El Nido destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/el%20nido",
+          "checked": null
+        },
+        {
+          "title": "El Nido barangay records",
+          "publisher": "Philippine Statistics Authority",
+          "href": "https://psa.gov.ph/classification/psgc/barangays/1705312000",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "El Nido, Palawan",
+        "description": "El Nido is not only a coastline of limestone islands. It is also an old Tagbanua settlement, a trading landscape, a place of archaeological discoveries and a living town whose name comes from the swiftlets nesting in its cliffs."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:linapacan",
+    "profile": {
+      "slug": "linapacan",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "Linapacan destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/linapacan",
+          "checked": null
+        },
+        {
+          "title": "Linapacan barangay records",
+          "publisher": "Philippine Statistics Authority",
+          "href": "https://psa.gov.ph/classification/psgc/barangays/1705313000",
+          "checked": null
+        },
+        {
+          "title": "Caseledan Fort historical-marker report",
+          "publisher": "Palawan News, reporting the National Museum and Linapacan LGU unveiling",
+          "href": "https://palawan-news.com/national-museum-linapacan-unveil-caseledan-fort-historical-marker/",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Linapacan, Palawan",
+        "description": "Linapacan is often treated as the blue-water passage between El Nido and Coron. Its ten island barangays, fishing communities and overgrown stone fort deserve more than a ferry-window glance."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:coron",
+    "profile": {
+      "slug": "coron",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "Coron destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/coron",
+          "checked": null
+        },
+        {
+          "title": "Coron Island Natural Biotic Area (Tentative List)",
+          "publisher": "UNESCO World Heritage Centre",
+          "href": "https://whc.unesco.org/en/tentativelists/5035/",
+          "checked": null
+        },
+        {
+          "title": "Coron Island: Tagbanwa ancestral domain and community stewardship",
+          "publisher": "ICCA Consortium",
+          "href": "https://www.iccaconsortium.org/2017/03/14/the-coron-island-philippines/",
+          "checked": null
+        },
+        {
+          "title": "The wrecks of Coron Bay",
+          "publisher": "DIVE Magazine",
+          "href": "https://divemagazine.com/scuba-diving-travel/wrecks-of-coron-bay-philippines",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Coron, Palawan",
+        "description": "The municipality of Coron is centred on Busuanga; Coron Island rises across the water. Their names overlap, but their stories are different — one a working town and dive base, the other the ancestral domain of the Calamian Tagbanwa."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:balabac",
+    "profile": {
+      "slug": "balabac",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "Balabac destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/balabac",
+          "checked": null
+        },
+        {
+          "title": "Cape Melville Lighthouse: 1996 landmark resolution",
+          "publisher": "National Historical Commission of the Philippines",
+          "href": "https://nhcp.gov.ph/1996-board-resolutions/",
+          "checked": null
+        },
+        {
+          "title": "Molbog cultural profile",
+          "publisher": "Bangsamoro Commission for the Preservation of Cultural Heritage",
+          "href": "https://bcpch.bangsamoro.gov.ph/molbog/",
+          "checked": null
+        },
+        {
+          "title": "Pusaka koupu-upuan logta lawod bangsa Molbog",
+          "publisher": "ICCA Registry",
+          "href": "https://www.iccaregistry.org/en/explore/Philippines/pusaka-koupu-upuan-logta-lawod-bangsa-molbog",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Balabac, Palawan",
+        "description": "Balabac is an archipelago at the southern edge of Palawan, closer to Sabah than to the island's northern resorts. Its Malay maritime history, Molbog communities, lighthouse and remarkable islands deserve to be approached with care, not as a last-minute add-on."
+      }
+    }
+  },
+  {
+    "key": "destinationProfile:cuyo-archipelago",
+    "profile": {
+      "slug": "cuyo-archipelago",
+      "links": [
+        {
+          "label": "Palawan Provincial Tourism",
+          "href": "https://turismo.palawan.gov.ph/",
+          "kind": "website",
+          "verified": true
+        }
+      ],
+      "gallery": [],
+      "transport": [],
+      "visitorInfo": [],
+      "bestSeason": "",
+      "businesses": [],
+      "sources": [
+        {
+          "title": "Cuyo destination guide",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/destinations/cuyo",
+          "checked": null
+        },
+        {
+          "title": "Fort Cuyo registry entry",
+          "publisher": "National Historical Commission of the Philippines",
+          "href": "https://philhistoricsites.nhcp.gov.ph/registry_database/fort-cuyo/",
+          "checked": null
+        },
+        {
+          "title": "Purongitan Festival",
+          "publisher": "Palawan Tourism, Provincial Government of Palawan",
+          "href": "https://turismo.palawan.gov.ph/news/purongitan-festival",
+          "checked": null
+        },
+        {
+          "title": "Cuyo barangay records",
+          "publisher": "Philippine Statistics Authority",
+          "href": "https://psa.gov.ph/classification/psgc/barangays/1705310000",
+          "checked": null
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "seo": {
+        "title": "Cuyo Archipelago, Palawan",
+        "description": "The Cuyo Archipelago is not one resort island. It is a chain of communities and sea routes with a long Cuyonon history, a walled church-fort in Cuyo town and private islands such as Pamalican that require a journey of their own."
+      }
+    }
+  }
+]

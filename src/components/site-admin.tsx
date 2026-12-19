@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { AgentControls } from "@/components/agent-controls";
 import { BrandingPanel } from "@/components/branding-panel";
+import { ProfileEditor } from "@/components/profile-editor";
 import type { BrandingRecord } from "@/lib/branding";
 import type { SiteContent, SiteContentKey } from "@/lib/site-content";
 
@@ -218,7 +219,7 @@ export function SiteAdmin({ adminConfigured, initialContent, updated: initialUpd
   const [unlocked, setUnlocked] = useState(false);
   const [ready, setReady] = useState(false);
   const [rawMode, setRawMode] = useState(false);
-  const [tab, setTab] = useState<"content" | "branding" | "agent">("content");
+  const [tab, setTab] = useState<"content" | "branding" | "agent" | "profiles">("content");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
@@ -398,6 +399,7 @@ export function SiteAdmin({ adminConfigured, initialContent, updated: initialUpd
               ["content", "Site content"],
               ["branding", "Branding & logo"],
               ["agent", "AI agent"],
+              ["profiles", "Destination & retreat profiles"],
             ] as const
           ).map(([key, label]) => (
             <button
@@ -420,6 +422,16 @@ export function SiteAdmin({ adminConfigured, initialContent, updated: initialUpd
         {tab === "agent" ? (
           <div className="mt-6">
             <AgentControls token={token} />
+          </div>
+        ) : null}
+
+        {tab === "profiles" ? (
+          <div className="mt-6">
+            <ProfileEditor
+              token={token}
+              destinations={content.destinationsData.map((item) => ({ slug: item.slug, name: item.name }))}
+              retreats={content.retreatsData.map((item) => ({ slug: item.slug, name: item.name }))}
+            />
           </div>
         ) : null}
 

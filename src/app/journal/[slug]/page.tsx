@@ -36,6 +36,16 @@ export default async function JournalArticlePage({ params }: Props) {
   if (!article) notFound();
 
   const related = articles.filter((item) => item.slug !== article.slug).slice(0, 2);
+  const connected = [
+    ...(article.destinationSlugs ?? []).flatMap((slug) => {
+      const destination = content.destinationsData.find((item) => item.slug === slug);
+      return destination ? [{ href: `/destinations/${destination.slug}`, kind: "Destination", label: destination.name }] : [];
+    }),
+    ...(article.retreatSlugs ?? []).flatMap((slug) => {
+      const retreat = content.retreatsData.find((item) => item.slug === slug);
+      return retreat ? [{ href: `/retreats/${retreat.slug}`, kind: "Retreat", label: retreat.name }] : [];
+    }),
+  ];
 
   return (
     <>
@@ -108,6 +118,24 @@ export default async function JournalArticlePage({ params }: Props) {
                   {article.pullQuote}
                 </p>
               </blockquote>
+
+              {connected.length > 0 ? (
+                <div className="mt-8 border-t border-navy/12 pt-5">
+                  <p className="eyebrow text-[8px] text-navy/40">Connected in the collection</p>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {connected.map((item) => (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          className="inline-flex items-center gap-2 border border-navy/15 px-3 py-2 font-label text-[8px] uppercase tracking-[0.14em] text-navy/60 transition-colors duration-300 hover:border-gold hover:text-gold-deep"
+                        >
+                          {item.kind} · {item.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
 
               <p className="mt-10 border-t border-navy/12 pt-4 text-[11px] leading-relaxed text-navy/40">
                 Destination imagery of Palawan. Property details and travel

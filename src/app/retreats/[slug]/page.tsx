@@ -4,7 +4,9 @@ import { notFound } from "next/navigation";
 import { PageFooterNav } from "@/components/page-footer-nav";
 import { Photo } from "@/components/photo";
 import { PublishedResearchNotes } from "@/components/published-research-notes";
+import { RetreatProfilePanel } from "@/components/retreat-profile-panel";
 import { SaveButton } from "@/components/save-button";
+import { getRetreatProfile } from "@/lib/profiles";
 import { getSiteContent } from "@/lib/site-content";
 
 export const dynamic = "force-dynamic";
@@ -21,12 +23,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const content = await getSiteContent();
   const retreat = content.retreatsData.find((item) => item.slug === slug);
   if (!retreat) return { title: "Retreat not found" };
+  const profile = await getRetreatProfile(slug);
+  const description = profile.seo.description || retreat.summary;
   return {
-    title: retreat.name,
-    description: retreat.summary,
+    title: profile.seo.title || retreat.name,
+    description,
     openGraph: {
       title: `${retreat.name} — Palawan Collective`,
-      description: retreat.summary,
+      description,
     },
   };
 }
@@ -37,6 +41,14 @@ export default async function RetreatPage({ params }: Props) {
   const retreats = content.retreatsData;
   const retreat = retreats.find((item) => item.slug === slug);
   if (!retreat) notFound();
+
+  const profile = await getRetreatProfile(retreat.slug);
+  const destination = content.destinationsData.find((item) => item.slug === retreat.destinationSlug);
+  const relatedJournal = content.journalData.filter(
+    (article) =>
+      article.retreatSlugs?.includes(retreat.slug) ||
+      article.destinationSlugs?.includes(retreat.destinationSlug),
+  );
 
   const related = retreats.filter((item) => item.slug !== retreat.slug).slice(0, 3);
   const index = retreats.findIndex((item) => item.slug === retreat.slug);
@@ -181,6 +193,13 @@ export default async function RetreatPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <RetreatProfilePanel
+        retreat={retreat}
+        profile={profile}
+        destinationName={destination?.name ?? retreat.location}
+        journal={relatedJournal}
+      />
 
       <PublishedResearchNotes targetKind="retreat" targetSlug={retreat.slug} />
 
