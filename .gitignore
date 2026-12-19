@@ -14,6 +14,9 @@ next-env.d.ts
 .env
 .env.*
 !.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
 
 # Logs
 *.log
@@ -36,3 +39,5 @@ Thumbs.db
 # Local uploads / scratch
 tmp/
 *.local
+.vinext/
+.cloudflare/

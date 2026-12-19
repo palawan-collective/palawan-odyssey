@@ -16,19 +16,20 @@ journal.
 
 | Layer | Technology |
 |---|---|
-| Framework | [Next.js](https://nextjs.org) 16.4.6 (App Router, server components, route handlers) |
-| UI runtime | React 19.2.6 + React DOM 19.2.6 |
+| Framework | Next.js 16.4.6 (App Router) running on **vinext 1.4.9** (Vite 8 reimplementation) |
+| Deployment | **Cloudflare Workers** via `@vinext/cloudflare` + `@cloudflare/vite-plugin` 2 |
+| UI runtime | React 19.3 + React DOM 19.3 |
 | Language | TypeScript 5.9.3 (strict mode), JSX |
 | Styling | Tailwind CSS 4.1.17 via `@tailwindcss/postcss` 4.1.17, custom design tokens in `globals.css` |
 | Typography | `next/font` with Cormorant Garamond (display), Inter (body), Jost (labels) |
 | Maps | Leaflet 1.9.4 + `@types/leaflet` (OpenStreetMap, Esri satellite, OpenTopoMap tiles) |
 | Icons | Lucide React 1.94.0 |
-| Database | PostgreSQL via `pg` 8.20.0 |
+| Database | PostgreSQL (Neon, Singapore region) via `@neondatabase/serverless` HTTP driver |
 | ORM | Drizzle ORM 0.45.2 + Drizzle Kit 0.31.10 |
 | AI providers | OpenRouter (`openrouter/free` models only) or any local OpenAI-compatible server (Ollama, LM Studio) |
 | Config | `dotenv` 17.3.1 |
 | Linting | ESLint 9.39.4 + `eslint-config-next` 16.4.6 (flat config) |
-| Tooling | PostCSS 8.5.23, Node.js 22+ |
+| Tooling | PostCSS 8.5.23, Node.js 22+, `cf` CLI 1.2 |
 
 ### Language profile
 
@@ -103,12 +104,14 @@ palawan-odyssey/
 ├── .gitignore
 ├── README.md
 ├── STUDIO_SETUP.md                     # Editorial studio operator guide
-├── drizzle.config.json                 # Drizzle Kit (PostgreSQL, schema path)
+├── drizzle.config.ts                   # Drizzle Kit (PostgreSQL via DATABASE_URL)
 ├── eslint.config.mjs                   # ESLint flat config
-├── next.config.ts                      # Next.js config
+├── next.config.ts                      # Next.js config (read by vinext)
 ├── package.json
 ├── postcss.config.mjs                  # Tailwind v4 PostCSS plugin
 ├── tsconfig.json                       # strict TS, "@/*" → "./src/*"
+├── vite.config.ts                      # vinext + Cloudflare Vite plugin
+├── cloudflare.config.ts                # Worker name, domain, compatibility flags
 └── src/
     ├── app/
     │   ├── layout.tsx                  # Root layout: fonts, header, footer, metadata
@@ -186,7 +189,7 @@ palawan-odyssey/
 ### Prerequisites
 
 - Node.js 22+
-- PostgreSQL 14+ (local or hosted)
+- PostgreSQL 14+ (local) or a Neon database (free tier)
 
 ### Install and run
 
@@ -194,24 +197,31 @@ palawan-odyssey/
 npm install
 cp .env.example .env        # then fill in values
 npx drizzle-kit push       # create tables from src/db/schema.ts
-npm run dev
+npm run dev                # Next.js dev server
+# or
+npm run dev:vinext         # vite dev on :3001 (Cloudflare Worker runtime)
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000 (or :3001 with vinext).
 
 ### Scripts
 
 | Command | Purpose |
 |---|---|
-| `npm run dev` | Development server |
-| `npm run build` | Production build |
-| `npm start` | Serve the production build |
+| `npm run dev` | Next.js development server |
+| `npm run build` | Next.js production build |
+| `npm start` | Serve the Next.js production build |
+| `npm run dev:vinext` | Vite dev server in the Workers runtime (port 3001) |
+| `npm run build:vinext` | Build the Cloudflare Worker bundle |
+| `npm run start:vinext` | Preview the built Worker locally |
+| `npm run deploy:vinext` | Build and deploy to Cloudflare Workers |
 | `npm run lint` | ESLint |
 | `npm run typecheck` | `tsc --noEmit` |
 
 ### Required environment
 
-See `.env.example` for the full annotated list.
+See `.env.example` for the full annotated list. Local Worker secrets live in
+`.dev.vars` (gitignored).
 
 | Variable | Required | Purpose |
 |---|---|---|
@@ -225,6 +235,30 @@ See `.env.example` for the full annotated list.
 
 Never expose Ollama, the admin token or provider keys to the browser or the
 public internet.
+
+---
+
+## Deployment (Cloudflare Workers)
+
+- **Live:** https://palawancollective.com
+- **Worker:** `palawan-odyssey` in the MerQato Digital account
+- **Runtime:** Cloudflare Workers via `vinext` + `@vinext/cloudflare`
+- **Database:** Neon PostgreSQL (`aws-ap-southeast-1`, Singapore) through the
+  `@neondatabase/serverless` HTTP driver
+- **Domain:** `palawancollective.com` attached as a Worker custom domain;
+  `www` redirects to the apex via a zone redirect rule
+- **Compatibility flags:** `nodejs_compat`, `nodejs_compat_populate_process_env`
+
+Deploy:
+
+```sh
+npm run deploy:vinext
+```
+
+Secrets are stored on the Worker with `wrangler secret put <NAME> --name
+palawan-odyssey` (or `cf`). `DATABASE_URL`, `EDITORIAL_ADMIN_TOKEN`,
+`AI_SECRET_ENCRYPTION_KEY`, `NEXT_PUBLIC_SITE_URL` and `OPENROUTER_MODEL` are
+configured; add `OPENROUTER_API_KEY` when AI features are enabled.
 
 ---
 
@@ -273,7 +307,8 @@ Defined as Tailwind v4 `@theme` tokens in `src/app/globals.css`:
 
 | Integration | Status |
 |---|---|
-| PostgreSQL + Drizzle | Wired; requires `DATABASE_URL` and `drizzle-kit push` |
+| Cloudflare Workers deployment | Live at https://palawancollective.com |
+| PostgreSQL + Drizzle | Wired to Neon (Singapore); schema pushed |
 | OpenRouter (free models) | Wired; requires a server-side key |
 | Local Ollama / LM Studio | Wired; requires a reachable OpenAI-compatible endpoint |
 | Enquiry webhook relay | Optional; requires `CONCIERGE_WEBHOOK_URL` |
